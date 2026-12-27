@@ -291,6 +291,16 @@
         }
       }
     },
+    "Calendars that others share with you on Google may need to be selected for syncing first." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kalender, die andere bei Google mit dir teilen, musst du eventuell erst für die Synchronisierung auswählen."
+          }
+        }
+      }
+    },
     "From %@ of appointments a day, suggestions stay short until the evening." : {
       "localizations" : {
         "de" : {
@@ -371,12 +381,32 @@
         }
       }
     },
+    "Instructions from Google" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anleitung von Google"
+          }
+        }
+      }
+    },
     "lento. doesn't read calendars that are off. New ones start switched on." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ausgeschaltete Kalender liest lento. nicht. Neue sind zunächst an."
+          }
+        }
+      }
+    },
+    "lento. sees every calendar that is set up on this device, including those from Google and Outlook." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "lento. sieht alle Kalender, die auf diesem Gerät eingerichtet sind, auch die von Google und Outlook."
           }
         }
       }
@@ -2292,6 +2322,16 @@
         }
       }
     },
+    "Missing a calendar?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kalender fehlt?"
+          }
+        }
+      }
+    },
     "Moment" : {
       "localizations" : {
         "de" : {
@@ -4048,6 +4088,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Titel werden nur für diese Seite geladen. lento. speichert sie nicht und nutzt sie nicht für deinen Plan. Nichts verlässt dein Gerät."
+          }
+        }
+      }
+    },
+    "To add one, open the Settings app and go to Apps, Calendar, Calendar Accounts, Add Account. It then shows up here." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Um einen hinzuzufügen, öffne die App „Einstellungen“ und geh zu Apps, Kalender, Kalender-Accounts, Account hinzufügen. Danach erscheint er hier."
           }
         }
       }

@@ -40,6 +40,7 @@ final class AccessibilityTests: XCTestCase {
         try audit(app, "Routine")
         app.tap("connect-calendar")
         app.tap("calendar-details")
+        app.tap("calendar-missing")
         try audit(app, "Calendar")
         app.buttons["Done"].firstMatch.tap()
         app.openTab(3)

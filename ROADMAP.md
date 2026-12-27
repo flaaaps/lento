@@ -34,6 +34,7 @@ Ohne diese Punkte sollte lento. nicht in den App Store.
 **Offen, nur bei klarem Nutzen:**
 
 - Abgleich zwischen Geräten, Ende-zu-Ende-verschlüsselt und freiwillig
+- Direkte Anmeldung bei Google Kalender, für alle, die ihren Account nicht in iOS einrichten können. Braucht Netzwerkcode, gespeicherte Zugangsdaten, neue Datenschutztexte, ein Google-Cloud-Projekt und für die Veröffentlichung meist eine Prüfung durch Google. Bis dahin erklärt die Kalenderseite den Weg über iOS
 - KI-Coach, der ausschließlich aus freigegebenen Übungen auswählt und erklärt, nie eigene erfindet
 - Bezahlmodell. Sicherheitshinweise, Quellen, Export und die Grundübungen bleiben immer kostenlos
 

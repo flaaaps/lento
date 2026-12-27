@@ -129,6 +129,8 @@ final class JourneyTests: XCTestCase {
         XCTAssertTrue(entry("Zahnärztin").exists)
         app.flip("calendar-toggle-Team")
         XCTAssertTrue(entry("Design Review").waitForExistence(timeout: 5))
+        app.tap("calendar-missing")
+        app.expect("calendar-missing-steps")
         app.buttons["Done"].firstMatch.tap()
         XCTAssertTrue(entry("Design Review").waitForNonExistence(timeout: 5))
     }

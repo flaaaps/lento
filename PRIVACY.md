@@ -1,6 +1,6 @@
 # Datenschutz
 
-**Alles, was jemand eingibt, bleibt auf dem Gerät.** Es gibt kein Konto, keinen Server, keine Analyse-Werkzeuge und keine Software von Dritten. Die App enthält keinen Netzwerkcode. Nur wer eine Quelle antippt, öffnet eine Website im Browser.
+**Alles, was jemand eingibt, bleibt auf dem Gerät.** Es gibt kein Konto, keinen Server, keine Analyse-Werkzeuge und keine Software von Dritten. Die App enthält keinen Netzwerkcode. Nur wer eine Quelle oder die Google-Anleitung auf der Kalenderseite antippt, öffnet eine Website im Browser.
 
 ## Welche Daten es gibt
 
@@ -21,6 +21,7 @@ Keine Berechtigung ist nötig, und jede wird erst angefragt, wenn jemand die Fun
   - Die Planung bekommt nur Beginn und Ende belegter Zeiten. Der Datentyp dafür hat keine Felder für mehr.
   - Unter **Routine → Kalender → Ansehen, was lento. sieht** steht jeder Eintrag, den die App liest, mit Titel und Kalendername. Ignorierte Einträge stehen mit Grund dabei. Titel werden nur geladen, solange diese Seite offen ist, und nie gespeichert, exportiert oder protokolliert.
   - Auf derselben Seite lassen sich einzelne Kalender ausschalten. Ausgeschaltete liest die App nicht. Gespeichert wird dafür nur die Kennung, die iOS dem Kalender gibt, kein Name. Sie ist nicht im Export.
+  - Kalender von Google, Outlook und anderen kommen über die in iOS eingerichteten Accounts. lento. meldet sich nirgends selbst an.
   - Orte und Notizen liest die App nicht. Bei Einladungen prüft sie nur, ob man selbst abgelehnt hat.
 - **Mitteilungen:** ohne Ton. Texte auf dem Sperrbildschirm erwähnen weder Stress noch Gesundheit. Ein Test stellt das sicher.
 - **Apple Health schreiben:** nur Achtsamkeitsminuten, nur wenn eingeschaltet.

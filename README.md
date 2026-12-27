@@ -86,7 +86,7 @@ Letzter vollständiger Lauf: 27. Dezember 2026, Xcode 27.3, Simulator iPhone 17 
 | UI-Tests: 9 geforderte Abläufe, Export und Kalenderansicht | 11 von 11 bestanden |
 | UI-Tests: Apple-Audit für Bedienungshilfen, 9 Screens | 2 von 2 bestanden, mit Ausnahmen (siehe unten) |
 | JSON-Inhalte gegen Schemas | 6 von 6 gültig |
-| Übersetzungen | 467 Texte, alle auf Deutsch und Englisch |
+| Übersetzungen | 472 Texte, alle auf Deutsch und Englisch |
 | Debug- und Release-Build | ohne Fehler, keine Warnungen im eigenen Code |
 | Freigabeprüfung für die Veröffentlichung | **schlägt absichtlich fehl**, fachliche Freigabe fehlt |
 

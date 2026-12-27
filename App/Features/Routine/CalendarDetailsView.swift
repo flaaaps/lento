@@ -36,7 +36,10 @@ struct CalendarDetailsView: View {
                         Text("These are the entries lento. can see today and in the next six days.")
                         Text("Titles are only loaded for this page. lento. doesn't save them or use them for your plan, and nothing leaves your device.").foregroundStyle(.lentoSecondary)
                     }
-                    if !calendars.isEmpty { choice }
+                    VStack(alignment: .leading, spacing: 24) {
+                        if !calendars.isEmpty { choice }
+                        missing
+                    }
                     if let entries {
                         if !calendars.isEmpty, !calendars.contains(where: model.isUsed) {
                             Text("All calendars are off, so lento. doesn't look at any appointments.").accessibilityIdentifier("calendar-all-off")
@@ -100,6 +103,26 @@ struct CalendarDetailsView: View {
                 Text("\(calendars.count(where: model.isUsed)) of \(calendars.count) on").font(.subheadline).foregroundStyle(.lentoSecondary)
             }
             .multilineTextAlignment(.leading)
+        }
+    }
+
+    /// Google, Outlook and the rest come through iOS, so lento. needs no sign-in and no network of its own.
+    private var missing: some View {
+        DisclosureGroup {
+            VStack(alignment: .leading, spacing: 12) {
+                Text("lento. sees every calendar that is set up on this device, including those from Google and Outlook.")
+                Text("To add one, open the Settings app and go to Apps, Calendar, Calendar Accounts, Add Account. It then shows up here.").accessibilityIdentifier("calendar-missing-steps")
+                Text("Calendars that others share with you on Google may need to be selected for syncing first.")
+                if let help = URL(string: "https://support.google.com/calendar/answer/99358?co=GENIE.Platform%3DiOS") {
+                    Link(destination: help) { Label("Instructions from Google", systemImage: "arrow.up.forward").frame(minHeight: 44) }.foregroundStyle(.lentoAccent)
+                }
+            }
+            .foregroundStyle(.lentoSecondary)
+            .fixedSize(horizontal: false, vertical: true)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .padding(.top, 8)
+        } label: {
+            Text("Missing a calendar?").fontWeight(.medium).foregroundStyle(.lentoText).frame(minHeight: 44).accessibilityIdentifier("calendar-missing")
         }
     }
 
