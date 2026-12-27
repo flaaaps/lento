@@ -1,0 +1,599 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lento.app/schemas/export.json",
+  "title": "Export",
+  "description": "A complete copy of someone's data. The same file is meant to be read by every platform. Contains how the person felt, so treat it as private.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "format",
+    "version",
+    "exportedAt",
+    "document",
+    "sessions",
+    "checkIns"
+  ],
+  "properties": {
+    "format": {
+      "const": "lento.export"
+    },
+    "version": {
+      "const": 1
+    },
+    "exportedAt": {
+      "$ref": "#/$defs/date"
+    },
+    "document": {
+      "$ref": "#/$defs/document"
+    },
+    "sessions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/session"
+      }
+    },
+    "checkIns": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/checkIn"
+      }
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "date": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?Z$"
+    },
+    "time": {
+      "type": "string",
+      "pattern": "^([01]\\d|2[0-3]):[0-5]\\d$"
+    },
+    "uuid": {
+      "type": "string",
+      "pattern": "^[0-9A-Fa-f-]{36}$"
+    },
+    "document": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "profile",
+        "preferences",
+        "routine"
+      ],
+      "properties": {
+        "profile": {
+          "$ref": "#/$defs/profile"
+        },
+        "preferences": {
+          "$ref": "#/$defs/preferences"
+        },
+        "routine": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "slots"
+          ],
+          "properties": {
+            "slots": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/slot"
+              }
+            }
+          }
+        },
+        "onboardedAt": {
+          "$ref": "#/$defs/date"
+        }
+      }
+    },
+    "profile": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "goals",
+        "experience",
+        "stressfulParts",
+        "preferredMinutes",
+        "dailyMinutes",
+        "schedule"
+      ],
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "goals": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "lessStress",
+              "switchOff",
+              "eveningRoutine",
+              "consciousBreaks",
+              "focus",
+              "regularPractice",
+              "wellbeing"
+            ]
+          }
+        },
+        "experience": {
+          "type": "string",
+          "enum": [
+            "new",
+            "some",
+            "regular"
+          ]
+        },
+        "stressfulParts": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "morning",
+              "midday",
+              "afternoon",
+              "evening",
+              "night"
+            ]
+          }
+        },
+        "preferredMinutes": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 20
+        },
+        "dailyMinutes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "schedule": {
+          "$ref": "#/$defs/schedule"
+        },
+        "stressFrequency": {
+          "type": "string",
+          "enum": [
+            "rarely",
+            "sometimes",
+            "often",
+            "mostDays"
+          ]
+        }
+      }
+    },
+    "schedule": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "wake",
+        "bed",
+        "workdays",
+        "workStart",
+        "workEnd",
+        "breaks",
+        "preferredParts",
+        "isFlexible",
+        "isConfirmed"
+      ],
+      "properties": {
+        "wake": {
+          "$ref": "#/$defs/time"
+        },
+        "bed": {
+          "$ref": "#/$defs/time"
+        },
+        "workdays": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday",
+              "sunday"
+            ]
+          }
+        },
+        "workStart": {
+          "$ref": "#/$defs/time"
+        },
+        "workEnd": {
+          "$ref": "#/$defs/time"
+        },
+        "breaks": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/time"
+          }
+        },
+        "preferredParts": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "morning",
+              "midday",
+              "afternoon",
+              "evening",
+              "night"
+            ]
+          }
+        },
+        "isFlexible": {
+          "type": "boolean"
+        },
+        "isConfirmed": {
+          "type": "boolean"
+        }
+      }
+    },
+    "preferences": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "guidance",
+        "gentleOnly",
+        "appearance",
+        "usesCalendar",
+        "savesMindfulMinutes",
+        "readsHealth",
+        "notifications"
+      ],
+      "properties": {
+        "guidance": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "voice",
+            "tones",
+            "ambient",
+            "haptics"
+          ],
+          "properties": {
+            "voice": {
+              "type": "boolean"
+            },
+            "tones": {
+              "type": "boolean"
+            },
+            "ambient": {
+              "type": "string",
+              "enum": [
+                "none",
+                "air",
+                "shore"
+              ]
+            },
+            "haptics": {
+              "type": "boolean"
+            }
+          }
+        },
+        "gentleOnly": {
+          "type": "boolean"
+        },
+        "appearance": {
+          "type": "string",
+          "enum": [
+            "system",
+            "light",
+            "dark"
+          ]
+        },
+        "usesCalendar": {
+          "type": "boolean"
+        },
+        "savesMindfulMinutes": {
+          "type": "boolean"
+        },
+        "readsHealth": {
+          "type": "boolean"
+        },
+        "notifications": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "isEnabled",
+            "kinds",
+            "maxPerDay",
+            "quietStart",
+            "quietEnd",
+            "snoozeMinutes"
+          ],
+          "properties": {
+            "isEnabled": {
+              "type": "boolean"
+            },
+            "kinds": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "routine",
+                  "windDown",
+                  "beforeMeeting"
+                ]
+              }
+            },
+            "maxPerDay": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 5
+            },
+            "quietStart": {
+              "$ref": "#/$defs/time"
+            },
+            "quietEnd": {
+              "$ref": "#/$defs/time"
+            },
+            "snoozeMinutes": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "pausedUntil": {
+              "$ref": "#/$defs/date"
+            }
+          }
+        },
+        "acknowledgedSafetyVersion": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "slot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "moment",
+        "days",
+        "time",
+        "flexibilityMinutes",
+        "minutes",
+        "isEnabled"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/uuid"
+        },
+        "moment": {
+          "type": "string",
+          "enum": [
+            "morning",
+            "pause",
+            "evening"
+          ]
+        },
+        "days": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "rule"
+          ],
+          "properties": {
+            "rule": {
+              "type": "string",
+              "enum": [
+                "everyDay",
+                "workdays",
+                "freeDays",
+                "custom"
+              ]
+            },
+            "days": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "monday",
+                  "tuesday",
+                  "wednesday",
+                  "thursday",
+                  "friday",
+                  "saturday",
+                  "sunday"
+                ]
+              }
+            }
+          }
+        },
+        "time": {
+          "$ref": "#/$defs/time"
+        },
+        "flexibilityMinutes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "minutes": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 20
+        },
+        "isEnabled": {
+          "type": "boolean"
+        },
+        "protocolID": {
+          "$ref": "#/$defs/id"
+        }
+      }
+    },
+    "session": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "protocolID",
+        "protocolVersion",
+        "paceID",
+        "plannedSeconds",
+        "completedSeconds",
+        "startedAt",
+        "endedAt",
+        "timeZone",
+        "outcome",
+        "source"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/uuid"
+        },
+        "protocolID": {
+          "$ref": "#/$defs/id"
+        },
+        "protocolVersion": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "paceID": {
+          "$ref": "#/$defs/id"
+        },
+        "plannedSeconds": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "completedSeconds": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "startedAt": {
+          "$ref": "#/$defs/date"
+        },
+        "endedAt": {
+          "$ref": "#/$defs/date"
+        },
+        "timeZone": {
+          "type": "string",
+          "minLength": 1
+        },
+        "outcome": {
+          "type": "string",
+          "enum": [
+            "completed",
+            "endedEarly"
+          ]
+        },
+        "source": {
+          "type": "string",
+          "enum": [
+            "recommendation",
+            "library",
+            "quickPause",
+            "routine",
+            "onboarding",
+            "shortcut"
+          ]
+        },
+        "stressBefore": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "feedback": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "feelings",
+            "recordedAt"
+          ],
+          "properties": {
+            "feelings": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "calmer",
+                  "moreFocused",
+                  "aboutTheSame",
+                  "moreTense",
+                  "uncomfortable"
+                ]
+              }
+            },
+            "recordedAt": {
+              "$ref": "#/$defs/date"
+            },
+            "pace": {
+              "type": "string",
+              "enum": [
+                "tooSlow",
+                "comfortable",
+                "tooFast"
+              ]
+            },
+            "again": {
+              "type": "string",
+              "enum": [
+                "yes",
+                "maybe",
+                "no"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "checkIn": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "date"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/uuid"
+        },
+        "date": {
+          "$ref": "#/$defs/date"
+        },
+        "stress": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "energy": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "mood": {
+          "type": "string",
+          "enum": [
+            "calm",
+            "content",
+            "scattered",
+            "restless",
+            "tense",
+            "low"
+          ]
+        },
+        "availableMinutes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "context": {
+          "type": "string",
+          "enum": [
+            "work",
+            "study",
+            "beforeMeeting",
+            "afterWork",
+            "beforeSleep",
+            "overwhelmed",
+            "takingABreak",
+            "justBecause"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,4647 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "“Later” means" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "„Später“ heißt"
+          }
+        }
+      }
+    },
+    "%@, %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@, %@"
+          }
+        }
+      }
+    },
+    "%@, %lld min" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@, %lld Min."
+          }
+        }
+      }
+    },
+    "%@, done" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@, erledigt"
+          }
+        }
+      }
+    },
+    "%@, less than a minute" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@, weniger als eine Minute"
+          }
+        }
+      }
+    },
+    "%@, moved to fit your calendar" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@, an deinen Kalender angepasst"
+          }
+        }
+      }
+    },
+    "%@. %lld participants." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@. %lld Teilnehmende."
+          }
+        }
+      }
+    },
+    "%lld entries couldn't be read. They are still stored, just not shown." : {
+      "localizations" : {
+        "de" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Eintrag konnte nicht gelesen werden. Er ist noch gespeichert, wird aber nicht angezeigt."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Einträge konnten nicht gelesen werden. Sie sind noch gespeichert, werden aber nicht angezeigt."
+                }
+              }
+            }
+          }
+        },
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld entry couldn't be read. It is still stored, just not shown."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld entries couldn't be read. They are still stored, just not shown."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld min" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Min."
+          }
+        }
+      }
+    },
+    "%lld minutes" : {
+      "localizations" : {
+        "de" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Minute"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Minuten"
+                }
+              }
+            }
+          }
+        },
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld minute"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld minutes"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld minutes for yourself." : {
+      "localizations" : {
+        "de" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Eine Minute für dich."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Minuten für dich."
+                }
+              }
+            }
+          }
+        },
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "One minute for yourself."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld minutes for yourself."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "A little lighter this time." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diesmal etwas leichter."
+          }
+        }
+      }
+    },
+    "A little slower this time." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diesmal etwas langsamer."
+          }
+        }
+      }
+    },
+    "An earlier rhythm was too fast for you. This one is slower." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein früherer Rhythmus war dir zu schnell. Dieser ist langsamer."
+          }
+        }
+      }
+    },
+    "An earlier rhythm was too slow for you. This one has shorter breaths." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein früherer Rhythmus war dir zu langsam. Dieser hat kürzere Atemzüge."
+          }
+        }
+      }
+    },
+    "Good to know. We'll lean towards a slower rhythm." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gut zu wissen. Wir wählen eher einen langsameren Rhythmus."
+          }
+        }
+      }
+    },
+    "Good to know. We'll lean towards shorter breaths." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gut zu wissen. Wir wählen eher kürzere Atemzüge."
+          }
+        }
+      }
+    },
+    "%lld of 5" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld von 5"
+          }
+        }
+      }
+    },
+    "%lld sessions" : {
+      "localizations" : {
+        "de" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Session"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Sessions"
+                }
+              }
+            }
+          }
+        },
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld session"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld sessions"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "± %lld min" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "± %lld Min."
+          }
+        }
+      }
+    },
+    "1 is calm, 5 is very stressed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 ist ruhig, 5 ist sehr gestresst"
+          }
+        }
+      }
+    },
+    "A calm habit starts small." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ruhige Gewohnheiten fangen klein an."
+          }
+        }
+      }
+    },
+    "A few minutes, just for you." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein paar Minuten nur für dich."
+          }
+        }
+      }
+    },
+    "A little more" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch ein wenig"
+          }
+        }
+      }
+    },
+    "A little room to breathe?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Etwas Raum zum Atmen?"
+          }
+        }
+      }
+    },
+    "A little space in your day." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein bisschen Raum in deinem Tag."
+          }
+        }
+      }
+    },
+    "A moment to leave things where they are." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein Moment, um die Dinge liegen zu lassen."
+          }
+        }
+      }
+    },
+    "A picture appears after check-ins on at least %lld days." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nach Check-ins an mindestens %lld Tagen siehst du hier einen Verlauf."
+          }
+        }
+      }
+    },
+    "A quiet nudge when it's time. No sound, and nothing personal on your lock screen." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein leiser Hinweis, wenn es so weit ist. Ohne Ton und ohne Persönliches auf dem Sperrbildschirm."
+          }
+        }
+      }
+    },
+    "A real break, even a short one." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eine echte Pause, auch wenn sie kurz ist."
+          }
+        }
+      }
+    },
+    "A short step away from work." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kurz raus aus der Arbeit."
+          }
+        }
+      }
+    },
+    "A steady rhythm before you go on." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein ruhiger Rhythmus, bevor es weitergeht."
+          }
+        }
+      }
+    },
+    "A steady rhythm for a clear head." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein ruhiger Rhythmus für einen klaren Kopf."
+          }
+        }
+      }
+    },
+    "A suggestion based on your answers. Change it, or do without." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein Vorschlag aus deinen Antworten. Pass ihn an oder lass ihn weg."
+          }
+        }
+      }
+    },
+    "A voice" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stimme"
+          }
+        }
+      }
+    },
+    "About lento." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Über lento."
+          }
+        }
+      }
+    },
+    "About the same" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ungefähr gleich"
+          }
+        }
+      }
+    },
+    "Add a session" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Session hinzufügen"
+          }
+        }
+      }
+    },
+    "Add or change details" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Details ergänzen oder ändern"
+          }
+        }
+      }
+    },
+    "After a few sessions you'll see when you take time to breathe and how it feels." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nach ein paar Sessions siehst du hier, wann du dir Zeit zum Atmen nimmst und wie es sich anfühlt."
+          }
+        }
+      }
+    },
+    "After a shorter night, keep it light." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nach einer kürzeren Nacht darf es leicht sein."
+          }
+        }
+      }
+    },
+    "After work" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nach der Arbeit"
+          }
+        }
+      }
+    },
+    "Afternoon" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nachmittag"
+          }
+        }
+      }
+    },
+    "Air" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Luft"
+          }
+        }
+      }
+    },
+    "All" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle"
+          }
+        }
+      }
+    },
+    "All safety notes" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle Sicherheitshinweise"
+          }
+        }
+      }
+    },
+    "All sessions" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle Sessions"
+          }
+        }
+      }
+    },
+    "All sounds and graphics were made for lento." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle Klänge und Grafiken wurden für lento. erstellt."
+          }
+        }
+      }
+    },
+    "All sources" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle Quellen"
+          }
+        }
+      }
+    },
+    "Already done" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schon erledigt"
+          }
+        }
+      }
+    },
+    "Also a good fit" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Passt auch gut"
+          }
+        }
+      }
+    },
+    "Also with" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zusätzlich mit"
+          }
+        }
+      }
+    },
+    "An easy place to start." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein einfacher Einstieg."
+          }
+        }
+      }
+    },
+    "An evening routine" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eine Abendroutine"
+          }
+        }
+      }
+    },
+    "And at most per day?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Und höchstens pro Tag?"
+          }
+        }
+      }
+    },
+    "Appearance" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erscheinungsbild"
+          }
+        }
+      }
+    },
+    "Apple Health" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apple Health"
+          }
+        }
+      }
+    },
+    "Apple Health can be connected later in Settings." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apple Health kannst du später in den Einstellungen verbinden."
+          }
+        }
+      }
+    },
+    "Apple Health isn't available on this device." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apple Health ist auf diesem Gerät nicht verfügbar."
+          }
+        }
+      }
+    },
+    "Apple Health shows less than six hours of sleep." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apple Health zeigt weniger als sechs Stunden Schlaf."
+          }
+        }
+      }
+    },
+    "Awake" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wach"
+          }
+        }
+      }
+    },
+    "Back" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zurück"
+          }
+        }
+      }
+    },
+    "Background sound" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hintergrundklang"
+          }
+        }
+      }
+    },
+    "Before a meeting" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vor einem Termin"
+          }
+        }
+      }
+    },
+    "Before appointments" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vor Terminen"
+          }
+        }
+      }
+    },
+    "Before sleep" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vor dem Schlafen"
+          }
+        }
+      }
+    },
+    "Before you begin" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bevor du beginnst"
+          }
+        }
+      }
+    },
+    "Begin" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beginnen"
+          }
+        }
+      }
+    },
+    "Begins a light pause of the length you choose." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beginnt eine leichte Pause in der Länge, die du wählst."
+          }
+        }
+      }
+    },
+    "Begins the evening session from your routine." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beginnt die Abend-Session aus deiner Routine."
+          }
+        }
+      }
+    },
+    "Best times for a pause" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gute Zeiten für eine Pause"
+          }
+        }
+      }
+    },
+    "Break at" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pause um"
+          }
+        }
+      }
+    },
+    "Breath awareness" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Atem beobachten"
+          }
+        }
+      }
+    },
+    "Breathe in" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einatmen"
+          }
+        }
+      }
+    },
+    "Breathe out" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ausatmen"
+          }
+        }
+      }
+    },
+    "Breathe regularly" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Regelmäßig atmen"
+          }
+        }
+      }
+    },
+    "Breathe the way you do. We'll begin in a moment." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Atme, wie du atmest. Gleich geht es los."
+          }
+        }
+      }
+    },
+    "Calendar" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kalender"
+          }
+        }
+      }
+    },
+    "Calm" : {
+      "comment" : "Stress level 1 of 5",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ruhig"
+          }
+        }
+      }
+    },
+    "Calmer" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ruhiger"
+          }
+        }
+      }
+    },
+    "Cancel" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abbrechen"
+          }
+        }
+      }
+    },
+    "Check-in" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Check-in"
+          }
+        }
+      }
+    },
+    "Checked against the published sources. Not yet reviewed by an independent expert." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mit den veröffentlichten Quellen abgeglichen. Noch nicht von unabhängigen Fachleuten geprüft."
+          }
+        }
+      }
+    },
+    "Choose as many as you want." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wähl so viele aus, wie du möchtest."
+          }
+        }
+      }
+    },
+    "Choose days" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tage auswählen"
+          }
+        }
+      }
+    },
+    "Close" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schließen"
+          }
+        }
+      }
+    },
+    "Comfortable" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Angenehm"
+          }
+        }
+      }
+    },
+    "Connect calendar" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kalender verbinden"
+          }
+        }
+      }
+    },
+    "Content" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zufrieden"
+          }
+        }
+      }
+    },
+    "Continue" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weiter"
+          }
+        }
+      }
+    },
+    "Continue whenever you're ready." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mach weiter, wenn du so weit bist."
+          }
+        }
+      }
+    },
+    "Daily balance" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tägliche Balance"
+          }
+        }
+      }
+    },
+    "Dark" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dunkel"
+          }
+        }
+      }
+    },
+    "Day" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tag"
+          }
+        }
+      }
+    },
+    "Days" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tage"
+          }
+        }
+      }
+    },
+    "Days off" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Freie Tage"
+          }
+        }
+      }
+    },
+    "Delete all data" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle Daten löschen"
+          }
+        }
+      }
+    },
+    "Delete everything" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alles löschen"
+          }
+        }
+      }
+    },
+    "Delete everything?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alles löschen?"
+          }
+        }
+      }
+    },
+    "Delete session" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Session löschen"
+          }
+        }
+      }
+    },
+    "Dizzy or short of breath? Stop and breathe normally." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schwindelig oder kurzatmig? Hör auf, atme normal."
+          }
+        }
+      }
+    },
+    "Done" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fertig"
+          }
+        }
+      }
+    },
+    "Draft" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Entwurf"
+          }
+        }
+      }
+    },
+    "Drained" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erschöpft"
+          }
+        }
+      }
+    },
+    "Earlier sessions" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Frühere Sessions"
+          }
+        }
+      }
+    },
+    "Easier once you've done a few other sessions." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leichter, wenn du schon ein paar andere Sessions gemacht hast."
+          }
+        }
+      }
+    },
+    "Edit" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bearbeiten"
+          }
+        }
+      }
+    },
+    "End session" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Session beenden"
+          }
+        }
+      }
+    },
+    "Energy" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Energie"
+          }
+        }
+      }
+    },
+    "Evening" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abend"
+          }
+        }
+      }
+    },
+    "Evening routine" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abendroutine"
+          }
+        }
+      }
+    },
+    "Evening session" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abend-Session"
+          }
+        }
+      }
+    },
+    "Evenings" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abends"
+          }
+        }
+      }
+    },
+    "Every day" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jeden Tag"
+          }
+        }
+      }
+    },
+    "Everything you enter stays on this device. There is no account, no tracking and no server." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alles, was du eingibst, bleibt auf diesem Gerät. Es gibt kein Konto, kein Tracking und keinen Server."
+          }
+        }
+      }
+    },
+    "Exact time" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Genaue Zeit"
+          }
+        }
+      }
+    },
+    "Experience" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erfahrung"
+          }
+        }
+      }
+    },
+    "Explore" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Entdecken"
+          }
+        }
+      }
+    },
+    "Export my data" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meine Daten exportieren"
+          }
+        }
+      }
+    },
+    "Feel the breath with your eyes closed. Works while the screen is on." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spür den Atem mit geschlossenen Augen. Funktioniert, solange der Bildschirm an ist."
+          }
+        }
+      }
+    },
+    "Finished sessions then show up in the Health app." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abgeschlossene Sessions erscheinen dann in der Health-App."
+          }
+        }
+      }
+    },
+    "Focus" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fokus"
+          }
+        }
+      }
+    },
+    "Free and busy times" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Freie und belegte Zeiten"
+          }
+        }
+      }
+    },
+    "From Apple Health" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aus Apple Health"
+          }
+        }
+      }
+    },
+    "Full of energy" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voller Energie"
+          }
+        }
+      }
+    },
+    "General wellbeing" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allgemeines Wohlbefinden"
+          }
+        }
+      }
+    },
+    "Get comfortable" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mach es dir bequem"
+          }
+        }
+      }
+    },
+    "Get started" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Los geht's"
+          }
+        }
+      }
+    },
+    "Get up" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aufstehen"
+          }
+        }
+      }
+    },
+    "Go to bed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schlafen gehen"
+          }
+        }
+      }
+    },
+    "Goals and experience" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ziele und Erfahrung"
+          }
+        }
+      }
+    },
+    "Good evening" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guten Abend"
+          }
+        }
+      }
+    },
+    "Good evening, %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guten Abend, %@"
+          }
+        }
+      }
+    },
+    "Good morning" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guten Morgen"
+          }
+        }
+      }
+    },
+    "Good morning, %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guten Morgen, %@"
+          }
+        }
+      }
+    },
+    "Got it" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verstanden"
+          }
+        }
+      }
+    },
+    "Haptics" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Haptik"
+          }
+        }
+      }
+    },
+    "Have you done breathing exercises before?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hast du schon Atemübungen gemacht?"
+          }
+        }
+      }
+    },
+    "Heart rate variability, milliseconds" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Herzfrequenzvariabilität, Millisekunden"
+          }
+        }
+      }
+    },
+    "Hello" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hallo"
+          }
+        }
+      }
+    },
+    "Hello, %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hallo, %@"
+          }
+        }
+      }
+    },
+    "How are you feeling right now?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wie geht es dir gerade?"
+          }
+        }
+      }
+    },
+    "How are your days?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wie sind deine Tage?"
+          }
+        }
+      }
+    },
+    "How do you feel now?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wie fühlst du dich jetzt?"
+          }
+        }
+      }
+    },
+    "How do you want to be guided?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wie möchtest du begleitet werden?"
+          }
+        }
+      }
+    },
+    "How it goes" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "So geht's"
+          }
+        }
+      }
+    },
+    "How long should a session be?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wie lang soll eine Session sein?"
+          }
+        }
+      }
+    },
+    "How much time do you have?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wie viel Zeit hast du?"
+          }
+        }
+      }
+    },
+    "How often do you feel stressed?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wie oft fühlst du dich gestresst?"
+          }
+        }
+      }
+    },
+    "How sessions felt" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wie sich Sessions angefühlt haben"
+          }
+        }
+      }
+    },
+    "How solid that is" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wie belastbar das ist"
+          }
+        }
+      }
+    },
+    "How you felt after %lld sessions that followed a check-in of 4 or 5. This shows what you noted, not what caused it." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wie du dich nach %lld Sessions gefühlt hast, vor denen dein Check-in bei 4 oder 5 lag. Das zeigt, was du notiert hast, nicht die Ursache."
+          }
+        }
+      }
+    },
+    "I practise regularly" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ich übe regelmäßig"
+          }
+        }
+      }
+    },
+    "If you back up your device, the backup includes lento." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wenn du dein Gerät sicherst, enthält das Backup auch lento."
+          }
+        }
+      }
+    },
+    "Import data" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Daten importieren"
+          }
+        }
+      }
+    },
+    "Imported %lld sessions." : {
+      "localizations" : {
+        "de" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Session importiert."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Sessions importiert."
+                }
+              }
+            }
+          }
+        },
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Imported %lld session."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Imported %lld sessions."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "in %lld min" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "in %lld Min."
+          }
+        }
+      }
+    },
+    "In between" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dazwischen"
+          }
+        }
+      }
+    },
+    "Includes studies that found no benefit." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enthält auch Studien, die keinen Nutzen fanden."
+          }
+        }
+      }
+    },
+    "Insights" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rückblick"
+          }
+        }
+      }
+    },
+    "It fits your goal “%@”." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Es passt zu deinem Ziel „%@“."
+          }
+        }
+      }
+    },
+    "It may not match your settings. You can choose another one in Explore." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sie passt vielleicht nicht zu deinen Einstellungen. Unter „Entdecken“ findest du andere."
+          }
+        }
+      }
+    },
+    "It's close to the time you usually get up." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Um diese Zeit stehst du normalerweise auf."
+          }
+        }
+      }
+    },
+    "It's close to your usual bedtime." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bald ist deine übliche Schlafenszeit."
+          }
+        }
+      }
+    },
+    "It's different from your last session." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Es ist etwas anderes als deine letzte Session."
+          }
+        }
+      }
+    },
+    "It's easy to follow without any practice." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Es geht ganz ohne Übung."
+          }
+        }
+      }
+    },
+    "Just a quick pause" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nur eine kurze Pause"
+          }
+        }
+      }
+    },
+    "Just because" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einfach so"
+          }
+        }
+      }
+    },
+    "Keep in mind" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gut zu wissen"
+          }
+        }
+      }
+    },
+    "Keep it gentle" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sanft halten"
+          }
+        }
+      }
+    },
+    "Lab experiment" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Laborexperiment"
+          }
+        }
+      }
+    },
+    "Language" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sprache"
+          }
+        }
+      }
+    },
+    "Last checked on %@. %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zuletzt geprüft am %@. %@"
+          }
+        }
+      }
+    },
+    "Later" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Später"
+          }
+        }
+      }
+    },
+    "Learn" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wissen"
+          }
+        }
+      }
+    },
+    "Length" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dauer"
+          }
+        }
+      }
+    },
+    "Lento is a musical term for a slow tempo. The app helps you find a pace that suits you." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lento steht in der Musik für ein langsames Tempo. Die App hilft dir, ein Tempo zu finden, das zu dir passt."
+          }
+        }
+      }
+    },
+    "lento. can find free moments between your appointments. iOS asks for full access, but we only look at when you're busy. Titles, places and guests aren't used, and nothing leaves your device." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "lento. kann freie Momente zwischen deinen Terminen finden. iOS fragt nach vollem Zugriff, wir schauen aber nur, wann du belegt bist. Titel, Orte und Gäste nutzen wir nicht, und nichts verlässt dein Gerät."
+          }
+        }
+      }
+    },
+    "lento. couldn't load its sessions." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "lento. konnte die Sessions nicht laden."
+          }
+        }
+      }
+    },
+    "lento. follows fixed rules based on what you tell it. The breathing techniques have been studied. This selection has not been clinically tested." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "lento. folgt festen Regeln, die auf deinen Angaben beruhen. Die Atemtechniken wurden untersucht. Diese Auswahl wurde nicht klinisch geprüft."
+          }
+        }
+      }
+    },
+    "lento. has no calendar access. Sessions stay at the times you set, and you can give each one some room to move." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "lento. hat keinen Zugriff auf deinen Kalender. Sessions bleiben bei den Zeiten, die du festlegst, und du kannst jeder etwas Spielraum geben."
+          }
+        }
+      }
+    },
+    "Less stress day to day" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weniger Stress im Alltag"
+          }
+        }
+      }
+    },
+    "Let lento. choose" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "lento. wählt aus"
+          }
+        }
+      }
+    },
+    "Let's bring things into one rhythm." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bringen wir alles in einen Rhythmus."
+          }
+        }
+      }
+    },
+    "Let's slow things down." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lass uns langsamer machen."
+          }
+        }
+      }
+    },
+    "Light" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hell"
+          }
+        }
+      }
+    },
+    "Like the system" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wie das System"
+          }
+        }
+      }
+    },
+    "Limitations" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einschränkungen"
+          }
+        }
+      }
+    },
+    "Limited evidence" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Begrenzte Evidenz"
+          }
+        }
+      }
+    },
+    "Low" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Niedergeschlagen"
+          }
+        }
+      }
+    },
+    "Low energy" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wenig Energie"
+          }
+        }
+      }
+    },
+    "Make room for a breath." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schaff Raum für einen Atemzug."
+          }
+        }
+      }
+    },
+    "Make some room between your day and your night." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mach etwas Raum zwischen deinem Tag und deiner Nacht."
+          }
+        }
+      }
+    },
+    "Maybe" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vielleicht"
+          }
+        }
+      }
+    },
+    "Maybe later" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vielleicht später"
+          }
+        }
+      }
+    },
+    "Meta-analysis" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metaanalyse"
+          }
+        }
+      }
+    },
+    "Midday" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mittag"
+          }
+        }
+      }
+    },
+    "Mindful Minutes already saved to Apple Health stay there. You can delete them in the Health app." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Achtsamkeitsminuten, die schon in Apple Health gespeichert sind, bleiben dort. Du kannst sie in der Health-App löschen."
+          }
+        }
+      }
+    },
+    "Minutes" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Minuten"
+          }
+        }
+      }
+    },
+    "Minutes per day" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Minuten pro Tag"
+          }
+        }
+      }
+    },
+    "Minutes per month" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Minuten pro Monat"
+          }
+        }
+      }
+    },
+    "Moment" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Moment"
+          }
+        }
+      }
+    },
+    "Month" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Monat"
+          }
+        }
+      }
+    },
+    "Mood" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stimmung"
+          }
+        }
+      }
+    },
+    "More focused" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fokussierter"
+          }
+        }
+      }
+    },
+    "More tense" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Angespannter"
+          }
+        }
+      }
+    },
+    "Morning" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Morgen"
+          }
+        }
+      }
+    },
+    "Morning session" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Morgen-Session"
+          }
+        }
+      }
+    },
+    "Most days" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An den meisten Tagen"
+          }
+        }
+      }
+    },
+    "Most of your sessions fall on weekends." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die meisten deiner Sessions liegen am Wochenende."
+          }
+        }
+      }
+    },
+    "Most of your sessions happen around midday." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die meisten deiner Sessions liegen um die Mittagszeit."
+          }
+        }
+      }
+    },
+    "Most of your sessions happen at night." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die meisten deiner Sessions liegen in der Nacht."
+          }
+        }
+      }
+    },
+    "Most of your sessions happen in the afternoon." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die meisten deiner Sessions liegen am Nachmittag."
+          }
+        }
+      }
+    },
+    "Most of your sessions happen in the morning." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die meisten deiner Sessions liegen am Morgen."
+          }
+        }
+      }
+    },
+    "Mostly calm" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eher ruhig"
+          }
+        }
+      }
+    },
+    "My days vary a lot" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meine Tage sind sehr unterschiedlich"
+          }
+        }
+      }
+    },
+    "New session" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neue Session"
+          }
+        }
+      }
+    },
+    "New to me" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neu für mich"
+          }
+        }
+      }
+    },
+    "Night" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nacht"
+          }
+        }
+      }
+    },
+    "No" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nein"
+          }
+        }
+      }
+    },
+    "No reason needed." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Es braucht keinen Grund."
+          }
+        }
+      }
+    },
+    "No rhythm to follow. You breathe the way you do." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kein Rhythmus, dem du folgen musst. Du atmest, wie du atmest."
+          }
+        }
+      }
+    },
+    "No session fits this day. That's fine." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An diesem Tag passt keine Session. Das ist in Ordnung."
+          }
+        }
+      }
+    },
+    "No sessions in this period." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Sessions in diesem Zeitraum."
+          }
+        }
+      }
+    },
+    "No values to show. Either there are none for this period or reading isn't allowed. iOS doesn't tell apps which." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Werte vorhanden. Entweder gibt es für diesen Zeitraum keine, oder das Lesen ist nicht erlaubt. iOS verrät Apps nicht, was davon zutrifft."
+          }
+        }
+      }
+    },
+    "Not available right now" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gerade nicht verfügbar"
+          }
+        }
+      }
+    },
+    "Not available while “Keep it gentle” is on" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nicht verfügbar, solange „Sanft halten“ aktiv ist"
+          }
+        }
+      }
+    },
+    "Not while you're doing something that needs your attention" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nicht bei Dingen, die deine Aufmerksamkeit brauchen"
+          }
+        }
+      }
+    },
+    "Nothing planned. You can breathe whenever you like." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nichts geplant. Du kannst atmen, wann du möchtest."
+          }
+        }
+      }
+    },
+    "Notice" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wahrnehmen"
+          }
+        }
+      }
+    },
+    "Notifications are turned off for lento. in iOS Settings." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mitteilungen für lento. sind in den iOS-Einstellungen ausgeschaltet."
+          }
+        }
+      }
+    },
+    "Off" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aus"
+          }
+        }
+      }
+    },
+    "Off. Your plan works without them." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aus. Dein Plan funktioniert auch ohne."
+          }
+        }
+      }
+    },
+    "Often" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oft"
+          }
+        }
+      }
+    },
+    "Okay" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Okay"
+          }
+        }
+      }
+    },
+    "On, at most %lld a day" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An, höchstens %lld am Tag"
+          }
+        }
+      }
+    },
+    "One light, easy minute to see how it feels. You can stop at any point." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eine leichte, einfache Minute, um zu sehen, wie es sich anfühlt. Du kannst jederzeit aufhören."
+          }
+        }
+      }
+    },
+    "One minute is enough for a pause." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eine Minute reicht für eine Pause."
+          }
+        }
+      }
+    },
+    "One thing at a time. This one is easy." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eins nach dem anderen. Das hier ist einfach."
+          }
+        }
+      }
+    },
+    "Only light rhythms, nothing slow or layered." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nur leichte Rhythmen, nichts Langsames oder Mehrstufiges."
+          }
+        }
+      }
+    },
+    "Open Settings" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einstellungen öffnen"
+          }
+        }
+      }
+    },
+    "Open the source" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quelle öffnen"
+          }
+        }
+      }
+    },
+    "Opens lento. and begins the session that fits right now." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Öffnet lento. und beginnt die Session, die gerade passt."
+          }
+        }
+      }
+    },
+    "Optional extras" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wenn du möchtest"
+          }
+        }
+      }
+    },
+    "Other" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Andere"
+          }
+        }
+      }
+    },
+    "Overview article" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Übersichtsartikel"
+          }
+        }
+      }
+    },
+    "Overwhelmed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Überfordert"
+          }
+        }
+      }
+    },
+    "Pause" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pause"
+          }
+        }
+      }
+    },
+    "Pause for a week" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eine Woche pausieren"
+          }
+        }
+      }
+    },
+    "Pause until tomorrow" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bis morgen pausieren"
+          }
+        }
+      }
+    },
+    "Paused" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pausiert"
+          }
+        }
+      }
+    },
+    "Paused until" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pausiert bis"
+          }
+        }
+      }
+    },
+    "Paused until %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pausiert bis %@"
+          }
+        }
+      }
+    },
+    "Pauses and mornings" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pausen und morgens"
+          }
+        }
+      }
+    },
+    "Period" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zeitraum"
+          }
+        }
+      }
+    },
+    "Pick up your rhythm." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Finde wieder in deinen Rhythmus."
+          }
+        }
+      }
+    },
+    "Pilot study" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pilotstudie"
+          }
+        }
+      }
+    },
+    "Practise" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Üben"
+          }
+        }
+      }
+    },
+    "Privacy and your data" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Datenschutz und deine Daten"
+          }
+        }
+      }
+    },
+    "Promising findings" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vielversprechende Erkenntnisse"
+          }
+        }
+      }
+    },
+    "Public guidance" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Öffentliche Empfehlung"
+          }
+        }
+      }
+    },
+    "Quick break" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kurze Pause"
+          }
+        }
+      }
+    },
+    "Quiet from" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ruhe ab"
+          }
+        }
+      }
+    },
+    "Quiet until" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ruhe bis"
+          }
+        }
+      }
+    },
+    "Quiet, without sound, and never about stress or health on your lock screen." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leise, ohne Ton und nie mit Stress- oder Gesundheitsangaben auf dem Sperrbildschirm."
+          }
+        }
+      }
+    },
+    "Randomised trial" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Randomisierte Studie"
+          }
+        }
+      }
+    },
+    "Rarely" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selten"
+          }
+        }
+      }
+    },
+    "Read only while in use. Just start and end times, never stored." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wird nur bei der Nutzung gelesen. Nur Beginn und Ende, nie gespeichert."
+          }
+        }
+      }
+    },
+    "Reads resting heart rate, heart rate variability and sleep. The values are shown, not stored. After a short night, lento. leans towards lighter sessions. Heart data never changes a recommendation." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Liest Ruheherzfrequenz, Herzfrequenzvariabilität und Schlaf. Die Werte werden angezeigt, nicht gespeichert. Nach einer kurzen Nacht schlägt lento. eher leichtere Sessions vor. Herzdaten verändern nie eine Empfehlung."
+          }
+        }
+      }
+    },
+    "Ready to wind down?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bereit, zur Ruhe zu kommen?"
+          }
+        }
+      }
+    },
+    "Real breaks" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bewusste Pausen"
+          }
+        }
+      }
+    },
+    "Regular break" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Regelmäßige Pause"
+          }
+        }
+      }
+    },
+    "Reinstalling the app usually fixes this. Your data stays on this device until you delete the app." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meist hilft es, die App neu zu installieren. Deine Daten bleiben auf dem Gerät, bis du die App löschst."
+          }
+        }
+      }
+    },
+    "Relax" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Entspannen"
+          }
+        }
+      }
+    },
+    "Reminders" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erinnerungen"
+          }
+        }
+      }
+    },
+    "Remove" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Entfernen"
+          }
+        }
+      }
+    },
+    "Rest" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ruhen"
+          }
+        }
+      }
+    },
+    "Resting heart rate, beats per minute" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ruheherzfrequenz, Schläge pro Minute"
+          }
+        }
+      }
+    },
+    "Restless" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unruhig"
+          }
+        }
+      }
+    },
+    "Resume now" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jetzt fortsetzen"
+          }
+        }
+      }
+    },
+    "Reviewed by a qualified expert." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Von qualifizierten Fachleuten geprüft."
+          }
+        }
+      }
+    },
+    "Rhythm in seconds" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rhythmus in Sekunden"
+          }
+        }
+      }
+    },
+    "Room to move" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spielraum"
+          }
+        }
+      }
+    },
+    "Rough answers are enough. This isn't a test." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ungefähre Antworten reichen. Das hier ist kein Test."
+          }
+        }
+      }
+    },
+    "Routine" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Routine"
+          }
+        }
+      }
+    },
+    "Safety" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sicherheit"
+          }
+        }
+      }
+    },
+    "Save" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sichern"
+          }
+        }
+      }
+    },
+    "Save sessions as Mindful Minutes" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sessions als Achtsamkeitsminuten sichern"
+          }
+        }
+      }
+    },
+    "Saving isn't allowed yet. You can change that in the Health app under Sharing." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Sichern ist noch nicht erlaubt. Du kannst das in der Health-App unter „Teilen“ ändern."
+          }
+        }
+      }
+    },
+    "Scattered" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zerstreut"
+          }
+        }
+      }
+    },
+    "Section" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bereich"
+          }
+        }
+      }
+    },
+    "Sessions move around your appointments." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sessions weichen deinen Terminen aus."
+          }
+        }
+      }
+    },
+    "Sessions of %lld minutes fit your days most often." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sessions mit %lld Minuten passen am häufigsten in deinen Alltag."
+          }
+        }
+      }
+    },
+    "Sessions pause when you leave the app. With sound on, they keep going." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sessions pausieren, wenn du die App verlässt. Mit Ton laufen sie weiter."
+          }
+        }
+      }
+    },
+    "Settings" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einstellungen"
+          }
+        }
+      }
+    },
+    "Shore" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ufer"
+          }
+        }
+      }
+    },
+    "Short break" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kurze Pause"
+          }
+        }
+      }
+    },
+    "Short breathing sessions that fit the day you're actually having." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kurze Atem-Sessions, die zu dem Tag passen, den du wirklich hast."
+          }
+        }
+      }
+    },
+    "Show heart rate and sleep in Insights" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Herzfrequenz und Schlaf im Rückblick zeigen"
+          }
+        }
+      }
+    },
+    "Shown in Insights if you turn it on, never stored by lento." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wird im Rückblick gezeigt, wenn du es einschaltest. lento. speichert davon nichts."
+          }
+        }
+      }
+    },
+    "Skip" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Überspringen"
+          }
+        }
+      }
+    },
+    "Skip and look around" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Überspringen und umsehen"
+          }
+        }
+      }
+    },
+    "Sleep from Apple Health" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schlaf aus Apple Health"
+          }
+        }
+      }
+    },
+    "Sleep, hours" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schlaf, Stunden"
+          }
+        }
+      }
+    },
+    "So far you've practised on weekdays only." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bisher hast du nur unter der Woche geübt."
+          }
+        }
+      }
+    },
+    "Soft tones" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sanfte Töne"
+          }
+        }
+      }
+    },
+    "Something a little different today." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heute mal etwas anderes."
+          }
+        }
+      }
+    },
+    "Something else" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Etwas anderes"
+          }
+        }
+      }
+    },
+    "Something else needed your attention." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Etwas anderes hat deine Aufmerksamkeit gebraucht."
+          }
+        }
+      }
+    },
+    "Something gentle, if you like." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Etwas Sanftes, wenn du magst."
+          }
+        }
+      }
+    },
+    "Something light, with nothing to achieve." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Etwas Leichtes, ohne etwas erreichen zu müssen."
+          }
+        }
+      }
+    },
+    "Sometimes" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manchmal"
+          }
+        }
+      }
+    },
+    "Sound and haptics" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ton und Haptik"
+          }
+        }
+      }
+    },
+    "Sources" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quellen"
+          }
+        }
+      }
+    },
+    "Spoken guidance" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gesprochene Anleitung"
+          }
+        }
+      }
+    },
+    "Start a breathing session" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Atem-Session starten"
+          }
+        }
+      }
+    },
+    "Start a session" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Session starten"
+          }
+        }
+      }
+    },
+    "Start my evening routine" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abendroutine starten"
+          }
+        }
+      }
+    },
+    "Start the day at your own pace." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Starte in deinem Tempo in den Tag."
+          }
+        }
+      }
+    },
+    "Starts right away" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beginnt sofort"
+          }
+        }
+      }
+    },
+    "Starts the session" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Startet die Session"
+          }
+        }
+      }
+    },
+    "Step %lld of %lld" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schritt %lld von %lld"
+          }
+        }
+      }
+    },
+    "Still up, %@?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch wach, %@?"
+          }
+        }
+      }
+    },
+    "Still up?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch wach?"
+          }
+        }
+      }
+    },
+    "Stop using the calendar" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kalender nicht mehr nutzen"
+          }
+        }
+      }
+    },
+    "Stop when" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hör auf, wenn"
+          }
+        }
+      }
+    },
+    "Stored on this device to shape your recommendations." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auf diesem Gerät gespeichert, um deine Empfehlungen anzupassen."
+          }
+        }
+      }
+    },
+    "Stress" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stress"
+          }
+        }
+      }
+    },
+    "Stress %@ of 5" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stress %@ von 5"
+          }
+        }
+      }
+    },
+    "Stress, as you noted it" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stress, wie du ihn notiert hast"
+          }
+        }
+      }
+    },
+    "Stressed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gestresst"
+          }
+        }
+      }
+    },
+    "Studying" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lernen"
+          }
+        }
+      }
+    },
+    "Support my focus" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meinen Fokus unterstützen"
+          }
+        }
+      }
+    },
+    "Switch off more easily" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Besser abschalten"
+          }
+        }
+      }
+    },
+    "Systematic review" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Systematisches Review"
+          }
+        }
+      }
+    },
+    "Take a minute." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nimm dir eine Minute."
+          }
+        }
+      }
+    },
+    "Take a moment before you go in." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nimm dir einen Moment, bevor es losgeht."
+          }
+        }
+      }
+    },
+    "Take a moment before your next appointment." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nimm dir einen Moment vor deinem nächsten Termin."
+          }
+        }
+      }
+    },
+    "Take a moment." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nimm dir einen Moment."
+          }
+        }
+      }
+    },
+    "Take a short break" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kurze Pause machen"
+          }
+        }
+      }
+    },
+    "Taking a break" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pause machen"
+          }
+        }
+      }
+    },
+    "Technique" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Technik"
+          }
+        }
+      }
+    },
+    "Tell us more" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mehr erzählen"
+          }
+        }
+      }
+    },
+    "Tense" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Angespannt"
+          }
+        }
+      }
+    },
+    "Thanks for telling us. We won't suggest this one for a while." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Danke, dass du das sagst. Wir schlagen diese Übung eine Weile nicht mehr vor."
+          }
+        }
+      }
+    },
+    "That happens, and it's good to know. We'll lean towards something else." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das kommt vor, und es ist gut zu wissen. Wir schlagen dir eher etwas anderes vor."
+          }
+        }
+      }
+    },
+    "That sounds like a lot. Let's keep this simple." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das klingt nach viel. Halten wir es einfach."
+          }
+        }
+      }
+    },
+    "That's fine. Your plan works without reminders." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das ist in Ordnung. Dein Plan funktioniert auch ohne Erinnerungen."
+          }
+        }
+      }
+    },
+    "The average of your check-ins per day. Days without one are left out." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Durchschnitt deiner Check-ins pro Tag. Tage ohne Check-in fehlen."
+          }
+        }
+      }
+    },
+    "The export didn't work. Please try again." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Export hat nicht geklappt. Bitte versuch es noch einmal."
+          }
+        }
+      }
+    },
+    "The export is a readable file that includes how you felt. Keep it somewhere private." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Export ist eine lesbare Datei, die auch enthält, wie es dir ging. Bewahr sie geschützt auf."
+          }
+        }
+      }
+    },
+    "The last change couldn't be saved. Please check that your device has free storage." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die letzte Änderung konnte nicht gespeichert werden. Bitte prüf, ob auf deinem Gerät noch Platz ist."
+          }
+        }
+      }
+    },
+    "The science behind it" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Wissenschaft dahinter"
+          }
+        }
+      }
+    },
+    "The technique in general" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Technik allgemein"
+          }
+        }
+      }
+    },
+    "There's a little space between %@ and %@." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zwischen %@ und %@ hast du etwas Luft."
+          }
+        }
+      }
+    },
+    "There's no slower rhythm for this technique right now. We'll lean towards others." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Für diese Übung gibt es gerade keinen langsameren Rhythmus. Wir schlagen eher andere vor."
+          }
+        }
+      }
+    },
+    "There's nothing here yet, and that's fine." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hier ist noch nichts, und das ist in Ordnung."
+          }
+        }
+      }
+    },
+    "These values depend on sleep, movement, health, and how they were measured. They are not a stress score, and lento. doesn't use heart data for recommendations." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diese Werte hängen von Schlaf, Bewegung, Gesundheit und der Messung ab. Sie sind kein Stress-Score, und lento. nutzt Herzdaten nicht für Empfehlungen."
+          }
+        }
+      }
+    },
+    "This could be your rhythm." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "So könnte dein Rhythmus aussehen."
+          }
+        }
+      }
+    },
+    "This device doesn't support haptics." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dieses Gerät unterstützt keine Haptik."
+          }
+        }
+      }
+    },
+    "This file comes from a newer version of lento. Please update first." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diese Datei stammt aus einer neueren Version von lento. Bitte aktualisiere zuerst die App."
+          }
+        }
+      }
+    },
+    "This file couldn't be read. Nothing was changed." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diese Datei konnte nicht gelesen werden. Es wurde nichts verändert."
+          }
+        }
+      }
+    },
+    "This helps with timing. You can change it whenever you like." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das hilft beim Zeitpunkt. Du kannst es jederzeit ändern."
+          }
+        }
+      }
+    },
+    "This rhythm and length" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dieser Rhythmus und diese Dauer"
+          }
+        }
+      }
+    },
+    "This session isn't available right now." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diese Session ist gerade nicht verfügbar."
+          }
+        }
+      }
+    },
+    "Time" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uhrzeit"
+          }
+        }
+      }
+    },
+    "Time left" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verbleibende Zeit"
+          }
+        }
+      }
+    },
+    "Time of day" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tageszeit"
+          }
+        }
+      }
+    },
+    "Today" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heute"
+          }
+        }
+      }
+    },
+    "Too fast" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zu schnell"
+          }
+        }
+      }
+    },
+    "Too slow" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zu langsam"
+          }
+        }
+      }
+    },
+    "Tried it a few times" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein paar Mal probiert"
+          }
+        }
+      }
+    },
+    "Turn on reminders" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erinnerungen einschalten"
+          }
+        }
+      }
+    },
+    "Type" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Art"
+          }
+        }
+      }
+    },
+    "Uncomfortable" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unangenehm"
+          }
+        }
+      }
+    },
+    "Unwind" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abschalten"
+          }
+        }
+      }
+    },
+    "Up to %lld a day" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bis zu %lld am Tag"
+          }
+        }
+      }
+    },
+    "Up to %lld a day, quiet from %@ to %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bis zu %lld am Tag, Ruhe von %@ bis %@"
+          }
+        }
+      }
+    },
+    "Usual length" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Übliche Dauer"
+          }
+        }
+      }
+    },
+    "Value" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wert"
+          }
+        }
+      }
+    },
+    "Version %@, content %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Version %@, Inhalte %@"
+          }
+        }
+      }
+    },
+    "Very stressed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sehr gestresst"
+          }
+        }
+      }
+    },
+    "Was the breathing pace comfortable?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "War das Atemtempo angenehm?"
+          }
+        }
+      }
+    },
+    "We don't know much about today, so this is a gentle default." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wir wissen noch wenig über heute, deshalb ist das ein sanfter Standard."
+          }
+        }
+      }
+    },
+    "We waited for you" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wir haben auf dich gewartet"
+          }
+        }
+      }
+    },
+    "Week" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Woche"
+          }
+        }
+      }
+    },
+    "Well studied" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gut untersuchte Methode"
+          }
+        }
+      }
+    },
+    "What does a usual day look like?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wie sieht ein normaler Tag aus?"
+          }
+        }
+      }
+    },
+    "What has been studied" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Was untersucht wurde"
+          }
+        }
+      }
+    },
+    "What it found" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Was herauskam"
+          }
+        }
+      }
+    },
+    "What lento. knows" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Was lento. weiß"
+          }
+        }
+      }
+    },
+    "What stands out" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Was auffällt"
+          }
+        }
+      }
+    },
+    "What we looked at" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Was wir berücksichtigt haben"
+          }
+        }
+      }
+    },
+    "What would you like?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Was wünschst du dir?"
+          }
+        }
+      }
+    },
+    "What you choose" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Was du auswählst"
+          }
+        }
+      }
+    },
+    "What's going on?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Was ist gerade los?"
+          }
+        }
+      }
+    },
+    "When does that usually happen?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wann passiert das meistens?"
+          }
+        }
+      }
+    },
+    "When you practise" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wann du übst"
+          }
+        }
+      }
+    },
+    "When you started out stressed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wenn du gestresst begonnen hast"
+          }
+        }
+      }
+    },
+    "Where it falls short" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wo die Grenzen liegen"
+          }
+        }
+      }
+    },
+    "Which ones" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Welche"
+          }
+        }
+      }
+    },
+    "Who was studied" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wer untersucht wurde"
+          }
+        }
+      }
+    },
+    "Why it's used" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Warum sie eingesetzt wird"
+          }
+        }
+      }
+    },
+    "Why this?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Warum das?"
+          }
+        }
+      }
+    },
+    "With any sound on, a session continues when you lock the screen." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mit Ton läuft eine Session weiter, wenn du den Bildschirm sperrst."
+          }
+        }
+      }
+    },
+    "With your calendar connected, the session can shift by this much to avoid appointments." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mit verbundenem Kalender darf sich die Session um so viel verschieben, um Terminen auszuweichen."
+          }
+        }
+      }
+    },
+    "Work" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arbeit"
+          }
+        }
+      }
+    },
+    "Work is done. Take a moment to switch off." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Arbeit ist geschafft. Nimm dir einen Moment zum Abschalten."
+          }
+        }
+      }
+    },
+    "Work or study ends" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arbeit oder Studium endet"
+          }
+        }
+      }
+    },
+    "Work or study starts" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arbeit oder Studium beginnt"
+          }
+        }
+      }
+    },
+    "Workdays" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arbeitstage"
+          }
+        }
+      }
+    },
+    "Would you do this session again?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Würdest du diese Session noch einmal machen?"
+          }
+        }
+      }
+    },
+    "Yes" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ja"
+          }
+        }
+      }
+    },
+    "You always see the breath on screen. Sound stays off unless you want it." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Du siehst den Atem immer auf dem Bildschirm. Ton gibt es nur, wenn du ihn möchtest."
+          }
+        }
+      }
+    },
+    "You chose “%@”." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Du hast „%@“ ausgewählt."
+          }
+        }
+      }
+    },
+    "You described your mood as “%@”." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Du hast deine Stimmung als „%@“ beschrieben."
+          }
+        }
+      }
+    },
+    "You have %lld minutes." : {
+      "localizations" : {
+        "de" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Du hast eine Minute."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Du hast %lld Minuten."
+                }
+              }
+            }
+          }
+        },
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "You have one minute."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "You have %lld minutes."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "You made room for %@, %@ in total." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Du hast dir Zeit für %@ genommen, insgesamt %@."
+          }
+        }
+      }
+    },
+    "You mostly take time to breathe in the evening." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Du nimmst dir vor allem am Abend Zeit zum Atmen."
+          }
+        }
+      }
+    },
+    "You rate “%@” as comfortable more often than others: %lld of %lld times." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Du bewertest „%@“ häufiger als angenehm als andere: %lld von %lld Mal."
+          }
+        }
+      }
+    },
+    "You rated this technique well before." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Du hast diese Technik schon gut bewertet."
+          }
+        }
+      }
+    },
+    "You said your energy is low." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Du hast wenig Energie angegeben."
+          }
+        }
+      }
+    },
+    "You told us you feel stressed, so we chose something gentle." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Du hast angegeben, dass du gestresst bist. Deshalb haben wir etwas Sanftes gewählt."
+          }
+        }
+      }
+    },
+    "You've got %lld minutes. Make them yours." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Du hast %lld Minuten. Mach sie zu deinen."
+          }
+        }
+      }
+    },
+    "You've liked this one before." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das mochtest du schon einmal."
+          }
+        }
+      }
+    },
+    "Your answers and sessions" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deine Antworten und Sessions"
+          }
+        }
+      }
+    },
+    "Your calendar has more than five hours booked today." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In deinem Kalender sind heute mehr als fünf Stunden belegt."
+          }
+        }
+      }
+    },
+    "Your calendar shows something in %lld minutes." : {
+      "localizations" : {
+        "de" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "In deinem Kalender steht in einer Minute etwas an."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "In deinem Kalender steht in %lld Minuten etwas an."
+                }
+              }
+            }
+          }
+        },
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Your calendar shows something in one minute."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Your calendar shows something in %lld minutes."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Your check-in" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dein Check-in"
+          }
+        }
+      }
+    },
+    "Your data couldn't be deleted. Please try again." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deine Daten konnten nicht gelöscht werden. Bitte versuch es noch einmal."
+          }
+        }
+      }
+    },
+    "Your data couldn't be opened, so nothing new is saved right now. Restarting your device may help. We haven't deleted anything." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deine Daten konnten nicht geöffnet werden, deshalb wird gerade nichts Neues gespeichert. Ein Neustart des Geräts kann helfen. Wir haben nichts gelöscht."
+          }
+        }
+      }
+    },
+    "Your day is full. A short pause can still be yours." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dein Tag ist voll. Eine kurze Pause kann trotzdem dir gehören."
+          }
+        }
+      }
+    },
+    "Your goals" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deine Ziele"
+          }
+        }
+      }
+    },
+    "Your name (optional)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dein Name (optional)"
+          }
+        }
+      }
+    },
+    "Your next appointment starts in %lld minutes. There's room for a breath." : {
+      "localizations" : {
+        "de" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "In einer Minute beginnt dein nächster Termin. Zeit für einen Atemzug."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "In %lld Minuten beginnt dein nächster Termin. Zeit für einen kurzen Moment für dich."
+                }
+              }
+            }
+          }
+        },
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Your next appointment starts in a minute. There's room for a breath."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Your next appointment starts in %lld minutes. There's room for a breath."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Your sessions" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deine Sessions"
+          }
+        }
+      }
+    },
+    "Your sessions, check-ins, routine and settings will be gone. This can't be undone." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deine Sessions, Check-ins, Routine und Einstellungen sind dann weg. Das lässt sich nicht rückgängig machen."
+          }
+        }
+      }
+    },
+    "Your usual day" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dein normaler Tag"
+          }
+        }
+      }
+    },
+    "Your usual work hours just ended." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deine übliche Arbeitszeit ist gerade vorbei."
+          }
+        }
+      }
+    },
+    "Your workday is behind you. Take a moment to switch off." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dein Arbeitstag ist vorbei. Nimm dir einen Moment zum Abschalten."
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

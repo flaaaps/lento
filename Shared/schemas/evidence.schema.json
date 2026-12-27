@@ -1,0 +1,152 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lento.app/schemas/evidence.json",
+  "title": "Sources",
+  "description": "Published work the app refers to, including work that found no benefit.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "contentVersion",
+    "sources"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "contentVersion": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "title",
+          "authors",
+          "year",
+          "journal",
+          "url",
+          "studyType",
+          "population",
+          "findings",
+          "limitations",
+          "stance",
+          "lastReviewed",
+          "reviewStatus"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/id"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "authors": {
+            "type": "string",
+            "minLength": 1
+          },
+          "year": {
+            "type": "integer",
+            "minimum": 1950
+          },
+          "journal": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https://"
+          },
+          "studyType": {
+            "type": "string",
+            "enum": [
+              "metaAnalysis",
+              "systematicReview",
+              "randomisedTrial",
+              "experiment",
+              "pilot",
+              "review",
+              "guidance"
+            ]
+          },
+          "population": {
+            "$ref": "#/$defs/text"
+          },
+          "findings": {
+            "$ref": "#/$defs/text"
+          },
+          "limitations": {
+            "$ref": "#/$defs/text"
+          },
+          "stance": {
+            "type": "string",
+            "enum": [
+              "supportive",
+              "mixed",
+              "critical",
+              "context"
+            ]
+          },
+          "lastReviewed": {
+            "$ref": "#/$defs/day"
+          },
+          "reviewStatus": {
+            "$ref": "#/$defs/reviewStatus"
+          },
+          "doi": {
+            "type": "string",
+            "pattern": "^10\\."
+          },
+          "participants": {
+            "type": "integer",
+            "minimum": 1
+          }
+        }
+      },
+      "minItems": 1
+    }
+  },
+  "$defs": {
+    "text": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "en",
+        "de"
+      ],
+      "properties": {
+        "en": {
+          "type": "string",
+          "minLength": 1
+        },
+        "de": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "description": "Every text exists in every supported language."
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "day": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "reviewStatus": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "sourceChecked",
+        "expertReviewed"
+      ],
+      "description": "draft: unchecked. sourceChecked: compared with the published source. expertReviewed: signed off by a qualified person."
+    }
+  }
+}

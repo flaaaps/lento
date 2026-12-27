@@ -1,0 +1,114 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lento.app/schemas/articles.json",
+  "title": "Learn articles",
+  "description": "Short explanations. Every one names its sources.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "contentVersion",
+    "articles"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "contentVersion": {
+      "type": "string",
+      "minLength": 1
+    },
+    "articles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "minutes",
+          "sources",
+          "lastReviewed",
+          "reviewStatus",
+          "title",
+          "lead",
+          "body"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/id"
+          },
+          "minutes": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 5
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/id"
+            },
+            "minItems": 1
+          },
+          "lastReviewed": {
+            "$ref": "#/$defs/day"
+          },
+          "reviewStatus": {
+            "$ref": "#/$defs/reviewStatus"
+          },
+          "title": {
+            "$ref": "#/$defs/text"
+          },
+          "lead": {
+            "$ref": "#/$defs/text"
+          },
+          "body": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/text"
+            },
+            "minItems": 1
+          }
+        }
+      },
+      "minItems": 1
+    }
+  },
+  "$defs": {
+    "text": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "en",
+        "de"
+      ],
+      "properties": {
+        "en": {
+          "type": "string",
+          "minLength": 1
+        },
+        "de": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "description": "Every text exists in every supported language."
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "day": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "reviewStatus": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "sourceChecked",
+        "expertReviewed"
+      ],
+      "description": "draft: unchecked. sourceChecked: compared with the published source. expertReviewed: signed off by a qualified person."
+    }
+  }
+}

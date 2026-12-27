@@ -1,0 +1,244 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2026.12.1",
+  "protocols": [
+    {
+      "id": "small-pause", "version": 1, "style": "paced", "experience": "new",
+      "name": { "en": "Small Pause", "de": "Kleine Pause" },
+      "summary": { "en": "A light, unhurried breath for the space between two things.", "de": "Ein leichter, ruhiger Atem für den Moment zwischen zwei Dingen." },
+      "intention": { "en": "Step out of what you were doing for a moment.", "de": "Kurz aus dem heraustreten, was du gerade getan hast." },
+      "howTo": [
+        { "en": "Sit or stand the way you already are. Nothing needs to change.", "de": "Sitz oder steh so, wie du gerade bist. Du musst nichts verändern." },
+        { "en": "Breathe in lightly, about as much as you normally would.", "de": "Atme leicht ein, ungefähr so viel wie sonst auch." },
+        { "en": "Let the breath leave a little more slowly than it came.", "de": "Lass den Atem etwas langsamer gehen, als er gekommen ist." }
+      ],
+      "categories": ["quickBreak", "relax"],
+      "defaultPace": "steady",
+      "paces": [
+        { "id": "light", "gentle": true, "name": { "en": "Lighter", "de": "Leichter" }, "phases": [ { "kind": "inhale", "seconds": 3 }, { "kind": "exhale", "seconds": 3 } ] },
+        { "id": "steady", "gentle": true, "name": { "en": "Standard", "de": "Standard" }, "phases": [ { "kind": "inhale", "seconds": 3 }, { "kind": "exhale", "seconds": 4 } ] }
+      ],
+      "durations": { "options": [1, 2, 3], "default": 2, "customMin": 1, "customMax": 5 },
+      "intents": { "quickBreak": 1.0, "relax": 0.55, "dailyBalance": 0.4, "focus": 0.35, "unwind": 0.3, "evening": 0.2, "awareness": 0.2 },
+      "restrictions": ["comfort-first", "stop-if-unwell"],
+      "science": {
+        "techniqueLevel": "limited", "doseLevel": "limited",
+        "rationale": { "en": "A short pause with a slightly slower breath is easy to fit in. It borrows from slow breathing, without asking you to breathe slowly from the first second.", "de": "Eine kurze Pause mit etwas langsamerem Atem passt fast überall hinein. Sie lehnt sich an langsames Atmen an, ohne dass du von der ersten Sekunde an langsam atmen musst." },
+        "studied": { "en": "In one pilot study with 47 students, one-minute breathing exercises went along with a larger drop in momentary anxiety than doing nothing in particular.", "de": "In einer Pilotstudie mit 47 Studierenden gingen einminütige Atemübungen mit einem stärkeren Rückgang momentaner Ängstlichkeit einher als eine Kontrollbedingung ohne Übung." },
+        "confidence": { "en": "Low. The pilot was small and tested other breathing patterns than this one.", "de": "Gering. Die Pilotstudie war klein und hat andere Atemmuster untersucht als dieses." },
+        "limits": { "en": "A review of 58 trials found that effective programmes tended to avoid sessions under five minutes. Treat this as a pause, not as a shortened version of a studied programme.", "de": "Ein Review von 58 Studien fand, dass wirksame Programme Sessions unter fünf Minuten eher vermieden. Sieh das hier als Pause, nicht als Kurzfassung eines untersuchten Programms." },
+        "references": [
+          { "source": "riedl-2026", "relation": { "en": "Tested one-minute exercises, but with cyclic sighing and box breathing.", "de": "Hat einminütige Übungen untersucht, allerdings mit zyklischem Seufzen und Box-Atmung." } },
+          { "source": "bentley-2023", "relation": { "en": "Counterpoint: very short sessions were less often effective.", "de": "Gegenposition: Sehr kurze Sessions waren seltener wirksam." } }
+        ]
+      },
+      "review": { "status": "sourceChecked", "lastReviewed": "2026-12-27" }
+    },
+    {
+      "id": "even-breath", "version": 1, "style": "paced", "experience": "new",
+      "name": { "en": "Even Breath", "de": "Gleichmäßiger Atem" },
+      "summary": { "en": "In and out for the same length. Simple enough to disappear into the background.", "de": "Ein und aus, gleich lang. So einfach, dass es in den Hintergrund rückt." },
+      "intention": { "en": "Settle into a steady, even rhythm.", "de": "In einen ruhigen, gleichmäßigen Rhythmus finden." },
+      "howTo": [
+        { "en": "Sit upright without being stiff, or lie down.", "de": "Sitz aufrecht, aber nicht steif, oder leg dich hin." },
+        { "en": "Breathe in through your nose if that is comfortable.", "de": "Atme durch die Nase ein, wenn es angenehm ist." },
+        { "en": "Give the way out the same time as the way in. Small breaths are fine.", "de": "Gib dem Ausatmen genauso viel Zeit wie dem Einatmen. Kleine Atemzüge reichen." }
+      ],
+      "categories": ["focus", "dailyBalance"],
+      "defaultPace": "steady",
+      "paces": [
+        { "id": "light", "gentle": true, "name": { "en": "Lighter", "de": "Leichter" }, "phases": [ { "kind": "inhale", "seconds": 4 }, { "kind": "exhale", "seconds": 4 } ] },
+        { "id": "steady", "gentle": false, "name": { "en": "Standard", "de": "Standard" }, "phases": [ { "kind": "inhale", "seconds": 5 }, { "kind": "exhale", "seconds": 5 } ] }
+      ],
+      "durations": { "options": [2, 3, 5, 10], "default": 5, "customMin": 1, "customMax": 15 },
+      "intents": { "focus": 1.0, "dailyBalance": 0.9, "relax": 0.55, "unwind": 0.45, "quickBreak": 0.45, "awareness": 0.35, "evening": 0.35 },
+      "restrictions": ["comfort-first", "stop-if-unwell"],
+      "science": {
+        "techniqueLevel": "wellStudied", "doseLevel": "promising",
+        "rationale": { "en": "Most research on breathing looks at slow, regular breathing at around six breaths a minute. The standard pace here is six.", "de": "Die meiste Forschung zum Atmen untersucht langsames, regelmäßiges Atmen mit rund sechs Atemzügen pro Minute. Das Standardtempo hier liegt bei sechs." },
+        "studied": { "en": "Two meta-analyses report small to moderate improvements in self-reported stress compared with control groups. Heart rate variability rises while people breathe slowly.", "de": "Zwei Metaanalysen berichten kleine bis moderate Verbesserungen beim selbst eingeschätzten Stress gegenüber Kontrollgruppen. Während des langsamen Atmens steigt die Herzfrequenzvariabilität." },
+        "confidence": { "en": "Moderate for slow breathing in general. Many trials are small, and risk of bias is a recurring concern.", "de": "Mittel für langsames Atmen allgemein. Viele Studien sind klein, und das Verzerrungsrisiko ist ein wiederkehrendes Thema." },
+        "limits": { "en": "A placebo-controlled trial with 400 people found slow breathing at 5.5 breaths a minute no better than paced breathing at 12. Part of the benefit may come from pausing and paying attention. Research on focus is early: lab studies saw fewer errors, not faster thinking.", "de": "Eine placebokontrollierte Studie mit 400 Personen fand langsames Atmen mit 5,5 Atemzügen pro Minute nicht wirksamer als angeleitetes Atmen mit 12. Ein Teil des Nutzens könnte vom Innehalten und der Aufmerksamkeit kommen. Die Forschung zum Fokus steht am Anfang: Laborstudien sahen weniger Fehler, kein schnelleres Denken." },
+        "references": [
+          { "source": "fincham-2023-meta", "relation": { "en": "Covers breathwork in general, not this exact pattern.", "de": "Betrachtet Atemübungen allgemein, nicht genau dieses Muster." } },
+          { "source": "groehn-2026", "relation": { "en": "Newest meta-analysis in healthy adults. More weekly minutes went along with larger effects.", "de": "Neueste Metaanalyse mit gesunden Erwachsenen. Mehr Minuten pro Woche gingen mit größeren Effekten einher." } },
+          { "source": "laborde-2022", "relation": { "en": "Heart rate variability during and after slow breathing.", "de": "Herzfrequenzvariabilität während und nach langsamem Atmen." } },
+          { "source": "laborde-2019-inhibition", "relation": { "en": "Fewer errors in an attention task after slow breathing, in athletes.", "de": "Weniger Fehler in einer Aufmerksamkeitsaufgabe nach langsamem Atmen, bei Sportlerinnen und Sportlern." } },
+          { "source": "fincham-2023-placebo", "relation": { "en": "Counterpoint: no advantage over a breathing placebo.", "de": "Gegenposition: kein Vorteil gegenüber einem Atem-Placebo." } }
+        ]
+      },
+      "review": { "status": "sourceChecked", "lastReviewed": "2026-12-27" }
+    },
+    {
+      "id": "long-exhale", "version": 1, "style": "paced", "experience": "new",
+      "name": { "en": "Long Exhale", "de": "Langes Ausatmen" },
+      "summary": { "en": "A soft breath in, and a longer way out.", "de": "Sanft ein, und etwas länger wieder aus." },
+      "intention": { "en": "Let the day go a little quieter.", "de": "Den Tag etwas leiser werden lassen." },
+      "howTo": [
+        { "en": "Get comfortable. Lying down is fine.", "de": "Mach es dir bequem. Liegen ist in Ordnung." },
+        { "en": "Breathe in softly. It does not need to be deep.", "de": "Atme sanft ein. Es muss nicht tief sein." },
+        { "en": "Let the breath out slowly through nose or mouth, without pushing.", "de": "Lass den Atem langsam durch Nase oder Mund gehen, ohne zu drücken." },
+        { "en": "If you run out of air early, just breathe in. Your body sets the pace.", "de": "Wenn dir die Luft früher ausgeht, atme einfach ein. Dein Körper gibt das Tempo vor." }
+      ],
+      "categories": ["unwind", "evening", "relax"],
+      "defaultPace": "steady",
+      "paces": [
+        { "id": "light", "gentle": true, "name": { "en": "Lighter", "de": "Leichter" }, "phases": [ { "kind": "inhale", "seconds": 3 }, { "kind": "exhale", "seconds": 4.5 } ] },
+        { "id": "steady", "gentle": false, "name": { "en": "Standard", "de": "Standard" }, "phases": [ { "kind": "inhale", "seconds": 4 }, { "kind": "exhale", "seconds": 6 } ] }
+      ],
+      "durations": { "options": [2, 3, 5, 10], "default": 5, "customMin": 1, "customMax": 15 },
+      "intents": { "evening": 1.0, "unwind": 1.0, "relax": 0.9, "dailyBalance": 0.5, "quickBreak": 0.4, "focus": 0.3, "awareness": 0.3 },
+      "restrictions": ["comfort-first", "stop-if-unwell"],
+      "science": {
+        "techniqueLevel": "promising", "doseLevel": "limited",
+        "rationale": { "en": "Many people find a longer exhale pleasant for winding down. It also brings the breath to about six a minute, the range most often studied.", "de": "Viele Menschen empfinden ein längeres Ausatmen beim Abschalten als angenehm. Es bringt den Atem außerdem auf etwa sechs Züge pro Minute, den am häufigsten untersuchten Bereich." },
+        "studied": { "en": "Slow breathing before bed was linked to better self-rated sleep in one 30-day study with 64 young adults, who practised 15 minutes each evening.", "de": "Langsames Atmen am Abend ging in einer 30-tägigen Studie mit 64 jungen Erwachsenen mit besser bewertetem Schlaf einher. Sie übten jeden Abend 15 Minuten." },
+        "confidence": { "en": "Reasonable for slow breathing, weak for the longer exhale itself.", "de": "Solide für langsames Atmen, schwach für das längere Ausatmen an sich." },
+        "limits": { "en": "A 12-week trial with 100 adults found no significant difference between a longer and an equal exhale. If an even rhythm feels better to you, choose that.", "de": "Eine 12-wöchige Studie mit 100 Erwachsenen fand keinen signifikanten Unterschied zwischen längerem und gleich langem Ausatmen. Wenn sich ein gleichmäßiger Rhythmus für dich besser anfühlt, nimm den." },
+        "references": [
+          { "source": "laborde-2019-sleep", "relation": { "en": "Slow breathing in the evening, longer than the sessions here.", "de": "Langsames Atmen am Abend, länger als die Sessions hier." } },
+          { "source": "birdee-2023", "relation": { "en": "Counterpoint: exhale length made no significant difference to stress.", "de": "Gegenposition: Die Länge des Ausatmens machte beim Stress keinen signifikanten Unterschied." } },
+          { "source": "meehan-2024", "relation": { "en": "Counterpoint: no effect of the ratio on heart rate variability at six breaths a minute.", "de": "Gegenposition: kein Effekt des Verhältnisses auf die Herzfrequenzvariabilität bei sechs Atemzügen pro Minute." } },
+          { "source": "zaccaro-2018", "relation": { "en": "Overview of slow breathing in healthy people.", "de": "Überblick zu langsamem Atmen bei gesunden Menschen." } }
+        ]
+      },
+      "review": { "status": "sourceChecked", "lastReviewed": "2026-12-27" }
+    },
+    {
+      "id": "belly-breath", "version": 1, "style": "paced", "experience": "new",
+      "name": { "en": "Belly Breath", "de": "Bauchatmung" },
+      "summary": { "en": "One hand on your belly, and a breath you can feel move.", "de": "Eine Hand auf dem Bauch und ein Atem, den du spüren kannst." },
+      "intention": { "en": "Let the breath drop lower, without forcing it.", "de": "Den Atem tiefer sinken lassen, ohne ihn zu erzwingen." },
+      "howTo": [
+        { "en": "Rest one hand on your belly, just below the ribs.", "de": "Leg eine Hand auf den Bauch, direkt unter die Rippen." },
+        { "en": "Breathe in and let the hand rise a little.", "de": "Atme ein und lass die Hand sich leicht heben." },
+        { "en": "Breathe out and feel it settle again. Your shoulders can stay soft.", "de": "Atme aus und spür, wie sie wieder sinkt. Die Schultern dürfen locker bleiben." }
+      ],
+      "categories": ["relax", "dailyBalance"],
+      "defaultPace": "steady",
+      "paces": [
+        { "id": "light", "gentle": true, "name": { "en": "Lighter", "de": "Leichter" }, "phases": [ { "kind": "inhale", "seconds": 3 }, { "kind": "exhale", "seconds": 4 } ] },
+        { "id": "steady", "gentle": true, "name": { "en": "Standard", "de": "Standard" }, "phases": [ { "kind": "inhale", "seconds": 4 }, { "kind": "exhale", "seconds": 5 } ] }
+      ],
+      "durations": { "options": [2, 3, 5, 10], "default": 5, "customMin": 1, "customMax": 15 },
+      "intents": { "relax": 1.0, "dailyBalance": 0.75, "unwind": 0.7, "awareness": 0.6, "evening": 0.6, "quickBreak": 0.4, "focus": 0.35 },
+      "restrictions": ["comfort-first", "stop-if-unwell"],
+      "science": {
+        "techniqueLevel": "promising", "doseLevel": "limited",
+        "rationale": { "en": "Feeling the belly move gives you something simple to follow. The NHS describes a similar exercise: breathe as low into the belly as is comfortable, without forcing it.", "de": "Die Bewegung des Bauchs zu spüren gibt dir etwas Einfaches, dem du folgen kannst. Der britische NHS beschreibt eine ähnliche Übung: so weit in den Bauch atmen, wie es angenehm ist, ohne es zu erzwingen." },
+        "studied": { "en": "A systematic review found three studies in adults. All three reported lower stress on at least one measure.", "de": "Ein systematisches Review fand drei Studien mit Erwachsenen. Alle drei berichteten weniger Stress bei mindestens einem Messwert." },
+        "confidence": { "en": "Limited. Only one of the three was a randomised trial, and the results could not be pooled.", "de": "Begrenzt. Nur eine der drei Studien war randomisiert, und die Ergebnisse ließen sich nicht zusammenfassen." },
+        "limits": { "en": "The studied programmes ranged from a single 20-minute session to nine months of practice. The NHS suggests at least five minutes.", "de": "Die untersuchten Programme reichten von einer einzelnen 20-Minuten-Session bis zu neun Monaten Übung. Der NHS empfiehlt mindestens fünf Minuten." },
+        "references": [
+          { "source": "hopper-2019", "relation": { "en": "Directly about diaphragmatic breathing.", "de": "Bezieht sich direkt auf Zwerchfellatmung." } },
+          { "source": "nhs-breathing", "relation": { "en": "Public guidance on a comparable exercise.", "de": "Öffentliche Anleitung zu einer vergleichbaren Übung." } }
+        ]
+      },
+      "review": { "status": "sourceChecked", "lastReviewed": "2026-12-27" }
+    },
+    {
+      "id": "breath-awareness", "version": 1, "style": "open", "experience": "new",
+      "name": { "en": "Just Noticing", "de": "Nur beobachten" },
+      "summary": { "en": "No count and no pace. You simply watch the breath you already have.", "de": "Kein Zählen, kein Tempo. Du beobachtest einfach den Atem, der schon da ist." },
+      "intention": { "en": "Notice your breath without changing it.", "de": "Den Atem wahrnehmen, ohne ihn zu verändern." },
+      "howTo": [
+        { "en": "Close your eyes, or rest them on one spot.", "de": "Schließ die Augen oder lass den Blick auf einem Punkt ruhen." },
+        { "en": "Let your breath do what it does. There is no right way.", "de": "Lass den Atem machen, was er macht. Es gibt kein Richtig." },
+        { "en": "When your mind wanders, come back when you notice.", "de": "Wenn die Gedanken wandern, komm zurück, sobald du es merkst." }
+      ],
+      "categories": ["awareness", "evening"],
+      "defaultPace": "open",
+      "paces": [
+        { "id": "open", "gentle": true, "name": { "en": "Your own pace", "de": "Dein eigenes Tempo" }, "phases": [
+          { "kind": "open", "seconds": 20, "cue": { "en": "Notice your breath, just as it is.", "de": "Nimm deinen Atem wahr, so wie er ist." } },
+          { "kind": "open", "seconds": 20, "cue": { "en": "Where do you feel it most?", "de": "Wo spürst du ihn am deutlichsten?" } },
+          { "kind": "open", "seconds": 20, "cue": { "en": "Let the next one come by itself.", "de": "Lass den nächsten von selbst kommen." } },
+          { "kind": "open", "seconds": 20, "cue": { "en": "Thoughts can pass through.", "de": "Gedanken dürfen vorbeiziehen." } },
+          { "kind": "open", "seconds": 20, "cue": { "en": "Notice the small gap after the breath leaves.", "de": "Bemerke die kleine Lücke nach dem Ausatmen." } },
+          { "kind": "open", "seconds": 20, "cue": { "en": "Nothing to change.", "de": "Nichts muss anders sein." } }
+        ] }
+      ],
+      "durations": { "options": [2, 3, 5, 10], "default": 3, "customMin": 1, "customMax": 15 },
+      "intents": { "awareness": 1.0, "evening": 0.6, "dailyBalance": 0.6, "unwind": 0.55, "relax": 0.5, "focus": 0.45, "quickBreak": 0.4 },
+      "restrictions": ["comfort-first", "stop-if-unwell"],
+      "science": {
+        "techniqueLevel": "limited", "doseLevel": "limited",
+        "rationale": { "en": "Following a pace does not suit everyone. Watching the breath is a common starting point in mindfulness practice and leaves your breathing alone.", "de": "Einem Tempo zu folgen passt nicht für alle. Den Atem zu beobachten ist ein üblicher Einstieg in Achtsamkeit und lässt deine Atmung, wie sie ist." },
+        "studied": { "en": "A meta-analysis of 65 trials on brief mindfulness training found a small reduction in negative mood.", "de": "Eine Metaanalyse von 65 Studien zu kurzem Achtsamkeitstraining fand einen kleinen Rückgang negativer Stimmung." },
+        "confidence": { "en": "Low. After correcting for unpublished studies, the effect nearly vanished.", "de": "Gering. Nach Korrektur um unveröffentlichte Studien verschwand der Effekt fast vollständig." },
+        "limits": { "en": "Those trials covered mindfulness training in general, not breath awareness alone. In a month-long comparison, structured breathing improved mood more than mindfulness meditation.", "de": "Diese Studien betrafen Achtsamkeitstraining allgemein, nicht nur das Beobachten des Atems. In einem einmonatigen Vergleich verbesserte strukturiertes Atmen die Stimmung stärker als Achtsamkeitsmeditation." },
+        "references": [
+          { "source": "schumer-2018", "relation": { "en": "Brief mindfulness training in general.", "de": "Kurzes Achtsamkeitstraining allgemein." } },
+          { "source": "balban-2023", "relation": { "en": "Used mindfulness meditation as the comparison group.", "de": "Nutzte Achtsamkeitsmeditation als Vergleichsgruppe." } }
+        ]
+      },
+      "review": { "status": "sourceChecked", "lastReviewed": "2026-12-27" }
+    },
+    {
+      "id": "resonance", "version": 1, "style": "paced", "experience": "some",
+      "name": { "en": "Resonance", "de": "Resonanz" },
+      "summary": { "en": "A slower, wave-like rhythm at about five and a half breaths a minute.", "de": "Ein langsamer, wellenartiger Rhythmus mit etwa fünfeinhalb Atemzügen pro Minute." },
+      "intention": { "en": "Stay with one slow, continuous wave.", "de": "Bei einer langsamen, durchgehenden Welle bleiben." },
+      "howTo": [
+        { "en": "Try this once slower breathing already feels easy.", "de": "Probier das, wenn sich langsameres Atmen schon leicht anfühlt." },
+        { "en": "Keep each breath small and smooth. Slow does not mean deep.", "de": "Halte jeden Atemzug klein und fließend. Langsam heißt nicht tief." },
+        { "en": "Let in and out run into each other, without a stop.", "de": "Lass Ein und Aus ineinander übergehen, ohne anzuhalten." }
+      ],
+      "categories": ["dailyBalance", "focus"],
+      "defaultPace": "light",
+      "paces": [
+        { "id": "light", "gentle": false, "name": { "en": "Lighter", "de": "Leichter" }, "phases": [ { "kind": "inhale", "seconds": 5 }, { "kind": "exhale", "seconds": 5 } ] },
+        { "id": "steady", "gentle": false, "name": { "en": "Slower", "de": "Langsamer" }, "phases": [ { "kind": "inhale", "seconds": 5.5 }, { "kind": "exhale", "seconds": 5.5 } ] }
+      ],
+      "durations": { "options": [3, 5, 10], "default": 5, "customMin": 3, "customMax": 20 },
+      "intents": { "dailyBalance": 1.0, "focus": 0.75, "unwind": 0.6, "relax": 0.55, "evening": 0.5, "awareness": 0.35, "quickBreak": 0.1 },
+      "restrictions": ["comfort-first", "stop-if-unwell", "not-when-gentle"],
+      "science": {
+        "techniqueLevel": "promising", "doseLevel": "limited",
+        "rationale": { "en": "At roughly 4.5 to 6.5 breaths a minute, breathing and heart rate tend to swing together. That is why this range is used in heart rate variability biofeedback.", "de": "Bei ungefähr 4,5 bis 6,5 Atemzügen pro Minute schwingen Atmung und Herzfrequenz oft im Gleichtakt. Deshalb wird dieser Bereich beim HRV-Biofeedback genutzt." },
+        "studied": { "en": "A meta-analysis of 58 biofeedback trials found small to moderate benefits in several areas.", "de": "Eine Metaanalyse von 58 Biofeedback-Studien fand kleine bis moderate Vorteile in mehreren Bereichen." },
+        "confidence": { "en": "Mixed. The change in heart rate rhythm is well documented, the benefit for wellbeing much less so.", "de": "Gemischt. Die Veränderung im Herzrhythmus ist gut dokumentiert, der Nutzen fürs Wohlbefinden deutlich weniger." },
+        "limits": { "en": "In the largest placebo-controlled trial so far, ten minutes a day at 5.5 breaths was no better than a breathing placebo. Biofeedback also adjusts to a measured, personal pace. This session does not measure anything.", "de": "In der bisher größten placebokontrollierten Studie waren zehn Minuten täglich mit 5,5 Atemzügen nicht besser als ein Atem-Placebo. Biofeedback passt sich zudem an ein gemessenes, persönliches Tempo an. Diese Session misst nichts." },
+        "references": [
+          { "source": "lehrer-2020", "relation": { "en": "Biofeedback with sensors, which this app does not offer.", "de": "Biofeedback mit Sensoren, das diese App nicht bietet." } },
+          { "source": "fincham-2023-placebo", "relation": { "en": "Counterpoint, at the same pace as the slower setting.", "de": "Gegenposition, im gleichen Tempo wie die langsamere Einstellung." } },
+          { "source": "laborde-2022", "relation": { "en": "Heart rate variability during slow breathing.", "de": "Herzfrequenzvariabilität bei langsamem Atmen." } }
+        ]
+      },
+      "review": { "status": "sourceChecked", "lastReviewed": "2026-12-27" }
+    },
+    {
+      "id": "soft-sigh", "version": 1, "style": "paced", "experience": "some",
+      "name": { "en": "Soft Sigh", "de": "Sanftes Seufzen" },
+      "summary": { "en": "A breath in, a small sip on top, and a long, easy release.", "de": "Einatmen, ein kleiner Schluck Luft obendrauf und dann lange loslassen." },
+      "intention": { "en": "Let go with a slow, quiet sigh.", "de": "Mit einem langsamen, leisen Seufzer loslassen." },
+      "howTo": [
+        { "en": "Breathe in through your nose until it feels comfortably full, not stretched.", "de": "Atme durch die Nase ein, bis es angenehm voll ist, nicht gedehnt." },
+        { "en": "Add one small sip of air. Skip it whenever it feels like too much.", "de": "Nimm noch einen kleinen Schluck Luft. Lass ihn weg, wenn es zu viel wird." },
+        { "en": "Let everything go slowly through the mouth.", "de": "Lass alles langsam durch den Mund gehen." }
+      ],
+      "categories": ["relax", "unwind"],
+      "defaultPace": "light",
+      "paces": [
+        { "id": "light", "gentle": false, "name": { "en": "Lighter", "de": "Leichter" }, "phases": [ { "kind": "inhale", "seconds": 2.5 }, { "kind": "topUp", "seconds": 1 }, { "kind": "exhale", "seconds": 5 } ] },
+        { "id": "steady", "gentle": false, "name": { "en": "Slower", "de": "Langsamer" }, "phases": [ { "kind": "inhale", "seconds": 3 }, { "kind": "topUp", "seconds": 1 }, { "kind": "exhale", "seconds": 6 } ] }
+      ],
+      "durations": { "options": [1, 2, 3, 5], "default": 3, "customMin": 1, "customMax": 5 },
+      "intents": { "relax": 0.9, "unwind": 0.8, "quickBreak": 0.6, "evening": 0.4, "dailyBalance": 0.4, "focus": 0.3, "awareness": 0.2 },
+      "restrictions": ["comfort-first", "stop-if-unwell", "not-when-gentle"],
+      "science": {
+        "techniqueLevel": "promising", "doseLevel": "limited",
+        "rationale": { "en": "This is a softer take on cyclic sighing, which uses two inhales and a long exhale.", "de": "Das ist eine sanftere Form des zyklischen Seufzens, bei dem auf zwei Einatmungen ein langes Ausatmen folgt." },
+        "studied": { "en": "In a month-long trial with 108 people, five minutes of cyclic sighing a day improved mood more than mindfulness meditation. Smaller studies from 2026 point in a similar direction for momentary anxiety.", "de": "In einer einmonatigen Studie mit 108 Personen verbesserten fünf Minuten zyklisches Seufzen am Tag die Stimmung stärker als Achtsamkeitsmeditation. Kleinere Studien von 2026 deuten bei momentaner Ängstlichkeit in eine ähnliche Richtung." },
+        "confidence": { "en": "Early. There are few trials, mostly with students, and participants knew which exercise they were doing.", "de": "Früh. Es gibt wenige Studien, meist mit Studierenden, und die Teilnehmenden wussten, welche Übung sie machten." },
+        "limits": { "en": "The studied version asks for fully expanded lungs. This one does not, so results may not carry over. About one in ten participants reported a negative experience with their exercise.", "de": "Die untersuchte Variante verlangt vollständig gefüllte Lungen. Diese hier nicht, die Ergebnisse sind also nicht unbedingt übertragbar. Etwa eine von zehn Personen berichtete von einer negativen Erfahrung mit ihrer Übung." },
+        "references": [
+          { "source": "balban-2023", "relation": { "en": "The original trial, with fuller breaths and five minutes a day.", "de": "Die ursprüngliche Studie, mit volleren Atemzügen und fünf Minuten am Tag." } },
+          { "source": "riedl-2026", "relation": { "en": "One-minute version in stressful everyday moments.", "de": "Einminütige Variante in belastenden Alltagsmomenten." } },
+          { "source": "wang-2026", "relation": { "en": "Five-minute sessions before studying.", "de": "Fünfminütige Sessions vor dem Lernen." } }
+        ]
+      },
+      "review": { "status": "sourceChecked", "lastReviewed": "2026-12-27" }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none" role="img" aria-label="lento">
+  <rect width="240" height="240" fill="#192923"/>
+  <circle cx="120" cy="120" r="27.78" stroke="#B6D7BC" stroke-opacity="0.95" stroke-width="2.6"/>
+  <circle cx="120" cy="120" r="48.90" stroke="#B6D7BC" stroke-opacity="0.79" stroke-width="2.6"/>
+  <circle cx="120" cy="120" r="70.02" stroke="#B6D7BC" stroke-opacity="0.64" stroke-width="2.6"/>
+  <circle cx="120" cy="120" r="91.15" stroke="#B6D7BC" stroke-opacity="0.48" stroke-width="2.6"/>
+  <circle cx="120" cy="120" r="112.27" stroke="#B6D7BC" stroke-opacity="0.33" stroke-width="2.6"/>
+  <circle cx="120" cy="120" r="11.02" fill="#DCEBCE"/>
+</svg>

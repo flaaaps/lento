@@ -1,0 +1,14 @@
+{
+  "description": "Expected position within a session. Every platform must reproduce these values exactly.",
+  "cases": [
+    { "name": "Long Exhale, 1 minute, whole breaths", "protocol": "long-exhale", "pace": "steady", "minutes": 1, "totalSeconds": 60, "positions": [
+      { "at": 0, "cycle": 0, "phase": "inhale", "level": 0 }, { "at": 2, "cycle": 0, "phase": "inhale", "level": 0.5 }, { "at": 4, "cycle": 0, "phase": "exhale", "level": 1 },
+      { "at": 7, "cycle": 0, "phase": "exhale", "level": 0.5 }, { "at": 10, "cycle": 1, "phase": "inhale", "level": 0 }, { "at": 60, "cycle": 5, "phase": "exhale", "level": 0, "complete": true } ] },
+    { "name": "Small Pause rounds to the nearest full breath", "protocol": "small-pause", "pace": "steady", "minutes": 1, "totalSeconds": 63, "positions": [
+      { "at": 62.9, "cycle": 8, "phase": "exhale" }, { "at": 63, "cycle": 8, "phase": "exhale", "level": 0, "complete": true } ] },
+    { "name": "Soft Sigh has a second inhale", "protocol": "soft-sigh", "pace": "steady", "minutes": 1, "totalSeconds": 60, "positions": [
+      { "at": 3, "cycle": 0, "phase": "topUp", "level": 0.82 }, { "at": 4, "cycle": 0, "phase": "exhale", "level": 1 }, { "at": 13.5, "cycle": 1, "phase": "topUp", "level": 0.91 } ] },
+    { "name": "Just Noticing is not cut to breaths", "protocol": "breath-awareness", "pace": "open", "minutes": 3, "totalSeconds": 180, "positions": [
+      { "at": 0, "cycle": 0, "phase": "open", "level": 0.5 }, { "at": 125, "cycle": 1, "phase": "open", "level": 0.5 } ] }
+  ]
+}

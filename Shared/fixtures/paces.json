@@ -1,0 +1,24 @@
+{
+  "description": "Which rhythm a technique starts with after earlier answers. History runs from oldest to newest. 'adaptation' is left out if the answers changed nothing.",
+  "cases": [
+    { "name": "New, nothing known", "protocol": "small-pause", "experience": "new", "expect": { "pace": "light" } },
+    { "name": "Some experience, nothing known", "protocol": "long-exhale", "experience": "some", "expect": { "pace": "steady" } },
+    { "name": "New and too fast: one step slower", "protocol": "small-pause", "experience": "new", "history": [{ "protocol": "small-pause", "pace": "light", "comfort": "tooFast" }], "expect": { "pace": "steady", "adaptation": "slower" } },
+    { "name": "Ending early because it was too fast counts as well", "protocol": "long-exhale", "experience": "new", "history": [{ "protocol": "long-exhale", "pace": "light", "comfort": "tooFast", "completed": false }], "expect": { "pace": "steady", "adaptation": "slower" } },
+    { "name": "Later sessions without an answer do not undo it", "protocol": "small-pause", "experience": "new", "history": [{ "protocol": "small-pause", "pace": "light", "comfort": "tooFast" }, { "protocol": "small-pause", "pace": "steady" }], "expect": { "pace": "steady", "adaptation": "slower" } },
+    { "name": "A comfortable rhythm stays, also for someone new", "protocol": "small-pause", "experience": "new", "history": [{ "protocol": "small-pause", "pace": "light", "comfort": "tooFast" }, { "protocol": "small-pause", "pace": "steady", "comfort": "comfortable" }], "expect": { "pace": "steady" } },
+    { "name": "Too slow after all: back again", "protocol": "small-pause", "experience": "new", "history": [{ "protocol": "small-pause", "pace": "light", "comfort": "tooFast" }, { "protocol": "small-pause", "pace": "steady", "comfort": "tooSlow" }], "expect": { "pace": "light", "adaptation": "lighter" } },
+    { "name": "Already the slowest one", "protocol": "small-pause", "experience": "some", "history": [{ "protocol": "small-pause", "pace": "steady", "comfort": "tooFast" }], "expect": { "pace": "steady", "adaptation": "nothingSlower" } },
+    { "name": "Too fast elsewhere carries over", "protocol": "belly-breath", "experience": "new", "history": [{ "protocol": "small-pause", "pace": "steady", "comfort": "tooFast" }], "expect": { "pace": "steady", "adaptation": "slower" } },
+    { "name": "Too fast elsewhere, but this one is slower anyway", "protocol": "even-breath", "experience": "new", "history": [{ "protocol": "small-pause", "pace": "light", "comfort": "tooFast" }], "expect": { "pace": "light", "adaptation": "slower" } },
+    { "name": "What was said about this technique counts more", "protocol": "belly-breath", "experience": "some", "history": [{ "protocol": "belly-breath", "pace": "light", "comfort": "comfortable" }, { "protocol": "small-pause", "pace": "steady", "comfort": "tooFast" }], "expect": { "pace": "light" } },
+    { "name": "Comfortable elsewhere changes nothing here", "protocol": "belly-breath", "experience": "new", "history": [{ "protocol": "even-breath", "pace": "steady", "comfort": "comfortable" }], "expect": { "pace": "light" } },
+    { "name": "Keeping it gentle limits how slow it gets", "protocol": "even-breath", "experience": "some", "gentleOnly": true, "history": [{ "protocol": "even-breath", "pace": "light", "comfort": "tooFast" }], "expect": { "pace": "light", "adaptation": "nothingSlower" } },
+    { "name": "Keeping it gentle still allows a slower gentle one", "protocol": "belly-breath", "experience": "some", "gentleOnly": true, "history": [{ "protocol": "belly-breath", "pace": "light", "comfort": "tooFast" }], "expect": { "pace": "steady", "adaptation": "slower" } },
+    { "name": "High stress stays gentle", "protocol": "long-exhale", "experience": "some", "highStress": true, "history": [{ "protocol": "long-exhale", "pace": "light", "comfort": "tooFast" }], "expect": { "pace": "light", "adaptation": "nothingSlower" } },
+    { "name": "More tense and too fast: slower", "protocol": "belly-breath", "experience": "some", "history": [{ "protocol": "belly-breath", "pace": "light", "comfort": "tooFast", "feelings": ["moreTense"] }], "expect": { "pace": "steady", "adaptation": "slower" } },
+    { "name": "More tense: lighter", "protocol": "long-exhale", "experience": "some", "history": [{ "protocol": "long-exhale", "pace": "steady", "comfort": "comfortable", "feelings": ["moreTense"] }], "expect": { "pace": "light" } },
+    { "name": "Uncomfortable never leads to a slower one", "protocol": "long-exhale", "experience": "some", "history": [{ "protocol": "long-exhale", "pace": "light", "comfort": "tooFast", "feelings": ["uncomfortable"] }], "expect": { "pace": "light" } },
+    { "name": "Without a rhythm there is nothing to adapt", "protocol": "breath-awareness", "experience": "new", "history": [{ "protocol": "small-pause", "pace": "light", "comfort": "tooFast" }], "expect": { "pace": "open" } }
+  ]
+}

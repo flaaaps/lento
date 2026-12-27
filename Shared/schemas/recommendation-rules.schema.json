@@ -1,0 +1,387 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lento.app/schemas/recommendation-rules.json",
+  "title": "Recommendation rules",
+  "description": "Weights and time windows. Chosen by the product team, not clinically validated.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "rulesVersion",
+    "checkInFreshnessMinutes",
+    "meetingHorizonMinutes",
+    "meetingBufferMinutes",
+    "afterWorkWindowMinutes",
+    "eveningLeadMinutes",
+    "morningWindowMinutes",
+    "busyDayMinutes",
+    "busyDayMaxMinutes",
+    "highStressMaxMinutes",
+    "shortSleepMinutes",
+    "healthFreshnessHours",
+    "intentWeights",
+    "adjustments"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "rulesVersion": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "checkInFreshnessMinutes": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "meetingHorizonMinutes": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "meetingBufferMinutes": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "afterWorkWindowMinutes": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "eveningLeadMinutes": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "morningWindowMinutes": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "busyDayMinutes": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "busyDayMaxMinutes": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "highStressMaxMinutes": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "shortSleepMinutes": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "healthFreshnessHours": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "intentWeights": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "base",
+        "goals",
+        "contexts",
+        "moods",
+        "stressHigh",
+        "stressLow",
+        "energyLow",
+        "evening",
+        "afterWork",
+        "morning",
+        "duringWork",
+        "meetingSoon",
+        "busyDay"
+      ],
+      "properties": {
+        "base": {
+          "$ref": "#/$defs/weights"
+        },
+        "goals": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "lessStress",
+            "switchOff",
+            "eveningRoutine",
+            "consciousBreaks",
+            "focus",
+            "regularPractice",
+            "wellbeing"
+          ],
+          "properties": {
+            "lessStress": {
+              "$ref": "#/$defs/weights"
+            },
+            "switchOff": {
+              "$ref": "#/$defs/weights"
+            },
+            "eveningRoutine": {
+              "$ref": "#/$defs/weights"
+            },
+            "consciousBreaks": {
+              "$ref": "#/$defs/weights"
+            },
+            "focus": {
+              "$ref": "#/$defs/weights"
+            },
+            "regularPractice": {
+              "$ref": "#/$defs/weights"
+            },
+            "wellbeing": {
+              "$ref": "#/$defs/weights"
+            }
+          }
+        },
+        "contexts": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "work",
+            "study",
+            "beforeMeeting",
+            "afterWork",
+            "beforeSleep",
+            "overwhelmed",
+            "takingABreak",
+            "justBecause"
+          ],
+          "properties": {
+            "work": {
+              "$ref": "#/$defs/weights"
+            },
+            "study": {
+              "$ref": "#/$defs/weights"
+            },
+            "beforeMeeting": {
+              "$ref": "#/$defs/weights"
+            },
+            "afterWork": {
+              "$ref": "#/$defs/weights"
+            },
+            "beforeSleep": {
+              "$ref": "#/$defs/weights"
+            },
+            "overwhelmed": {
+              "$ref": "#/$defs/weights"
+            },
+            "takingABreak": {
+              "$ref": "#/$defs/weights"
+            },
+            "justBecause": {
+              "$ref": "#/$defs/weights"
+            }
+          }
+        },
+        "moods": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "calm",
+            "content",
+            "restless",
+            "tense",
+            "low",
+            "scattered"
+          ],
+          "properties": {
+            "calm": {
+              "$ref": "#/$defs/weights"
+            },
+            "content": {
+              "$ref": "#/$defs/weights"
+            },
+            "restless": {
+              "$ref": "#/$defs/weights"
+            },
+            "tense": {
+              "$ref": "#/$defs/weights"
+            },
+            "low": {
+              "$ref": "#/$defs/weights"
+            },
+            "scattered": {
+              "$ref": "#/$defs/weights"
+            }
+          }
+        },
+        "stressHigh": {
+          "$ref": "#/$defs/weights"
+        },
+        "stressLow": {
+          "$ref": "#/$defs/weights"
+        },
+        "energyLow": {
+          "$ref": "#/$defs/weights"
+        },
+        "evening": {
+          "$ref": "#/$defs/weights"
+        },
+        "afterWork": {
+          "$ref": "#/$defs/weights"
+        },
+        "morning": {
+          "$ref": "#/$defs/weights"
+        },
+        "duringWork": {
+          "$ref": "#/$defs/weights"
+        },
+        "meetingSoon": {
+          "$ref": "#/$defs/weights"
+        },
+        "busyDay": {
+          "$ref": "#/$defs/weights"
+        }
+      }
+    },
+    "adjustments": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "calmer",
+        "moreFocused",
+        "aboutTheSame",
+        "moreTense",
+        "uncomfortable",
+        "againYes",
+        "againNo",
+        "completed",
+        "endedEarly",
+        "dismissed",
+        "historyDays",
+        "dismissalDays",
+        "minimum",
+        "maximum",
+        "repeatedTwice",
+        "repeatedWindowHours",
+        "preferredDayPart",
+        "gentleWhenStressed",
+        "gentleWhenNew",
+        "nothingSlower"
+      ],
+      "properties": {
+        "calmer": {
+          "type": "number",
+          "minimum": -1,
+          "maximum": 90
+        },
+        "moreFocused": {
+          "type": "number",
+          "minimum": -1,
+          "maximum": 90
+        },
+        "aboutTheSame": {
+          "type": "number",
+          "minimum": -1,
+          "maximum": 90
+        },
+        "moreTense": {
+          "type": "number",
+          "minimum": -1,
+          "maximum": 90
+        },
+        "uncomfortable": {
+          "type": "number",
+          "minimum": -1,
+          "maximum": 90
+        },
+        "againYes": {
+          "type": "number",
+          "minimum": -1,
+          "maximum": 90
+        },
+        "againNo": {
+          "type": "number",
+          "minimum": -1,
+          "maximum": 90
+        },
+        "completed": {
+          "type": "number",
+          "minimum": -1,
+          "maximum": 90
+        },
+        "endedEarly": {
+          "type": "number",
+          "minimum": -1,
+          "maximum": 90
+        },
+        "dismissed": {
+          "type": "number",
+          "minimum": -1,
+          "maximum": 90
+        },
+        "historyDays": {
+          "type": "number",
+          "minimum": -1,
+          "maximum": 90
+        },
+        "dismissalDays": {
+          "type": "number",
+          "minimum": -1,
+          "maximum": 90
+        },
+        "minimum": {
+          "type": "number",
+          "minimum": -1,
+          "maximum": 90
+        },
+        "maximum": {
+          "type": "number",
+          "minimum": -1,
+          "maximum": 90
+        },
+        "repeatedTwice": {
+          "type": "number",
+          "minimum": -1,
+          "maximum": 90
+        },
+        "repeatedWindowHours": {
+          "type": "number",
+          "minimum": -1,
+          "maximum": 90
+        },
+        "preferredDayPart": {
+          "type": "number",
+          "minimum": -1,
+          "maximum": 90
+        },
+        "gentleWhenStressed": {
+          "type": "number",
+          "minimum": -1,
+          "maximum": 90
+        },
+        "gentleWhenNew": {
+          "type": "number",
+          "minimum": -1,
+          "maximum": 90
+        },
+        "nothingSlower": {
+          "type": "number",
+          "minimum": -1,
+          "maximum": 0
+        }
+      }
+    }
+  },
+  "$defs": {
+    "weights": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string",
+        "enum": [
+          "quickBreak",
+          "relax",
+          "focus",
+          "unwind",
+          "evening",
+          "dailyBalance",
+          "awareness"
+        ]
+      },
+      "additionalProperties": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 2
+      }
+    }
+  }
+}

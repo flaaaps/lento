@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "rulesVersion": 2,
+  "checkInFreshnessMinutes": 120,
+  "meetingHorizonMinutes": 45,
+  "meetingBufferMinutes": 2,
+  "afterWorkWindowMinutes": 150,
+  "eveningLeadMinutes": 120,
+  "morningWindowMinutes": 120,
+  "busyDayMinutes": 300,
+  "busyDayMaxMinutes": 3,
+  "highStressMaxMinutes": 5,
+  "shortSleepMinutes": 360,
+  "healthFreshnessHours": 18,
+  "intentWeights": {
+    "base": { "dailyBalance": 0.35, "relax": 0.3, "awareness": 0.1 },
+    "goals": {
+      "lessStress": { "relax": 0.35, "dailyBalance": 0.15 },
+      "switchOff": { "unwind": 0.4 },
+      "eveningRoutine": { "evening": 0.2, "unwind": 0.15 },
+      "consciousBreaks": { "quickBreak": 0.3, "awareness": 0.15 },
+      "focus": { "focus": 0.4 },
+      "regularPractice": { "dailyBalance": 0.35 },
+      "wellbeing": { "dailyBalance": 0.25, "awareness": 0.1 }
+    },
+    "contexts": {
+      "work": { "focus": 0.6, "quickBreak": 0.4 },
+      "study": { "focus": 0.9 },
+      "beforeMeeting": { "quickBreak": 0.9, "focus": 0.3 },
+      "afterWork": { "unwind": 1.0 },
+      "beforeSleep": { "evening": 1.2 },
+      "overwhelmed": { "relax": 0.8, "quickBreak": 0.5 },
+      "takingABreak": { "quickBreak": 0.8, "relax": 0.2 },
+      "justBecause": { "dailyBalance": 0.3, "awareness": 0.4 }
+    },
+    "moods": {
+      "calm": { "dailyBalance": 0.2, "awareness": 0.2 },
+      "content": { "dailyBalance": 0.2 },
+      "restless": { "relax": 0.4 },
+      "tense": { "relax": 0.5 },
+      "low": { "relax": 0.2, "awareness": 0.2 },
+      "scattered": { "focus": 0.6 }
+    },
+    "stressHigh": { "relax": 0.9, "quickBreak": 0.2 },
+    "stressLow": { "dailyBalance": 0.25, "awareness": 0.15 },
+    "energyLow": { "relax": 0.15, "awareness": 0.15 },
+    "evening": { "evening": 0.9, "unwind": 0.3 },
+    "afterWork": { "unwind": 0.8 },
+    "morning": { "dailyBalance": 0.35 },
+    "duringWork": { "focus": 0.25, "quickBreak": 0.2 },
+    "meetingSoon": { "quickBreak": 1.0 },
+    "busyDay": { "quickBreak": 0.4 }
+  },
+  "adjustments": {
+    "calmer": 0.08, "moreFocused": 0.08, "aboutTheSame": 0.0, "moreTense": -0.18, "uncomfortable": -0.35,
+    "againYes": 0.08, "againNo": -0.2, "completed": 0.015, "endedEarly": -0.03, "dismissed": -0.06,
+    "historyDays": 60, "dismissalDays": 14, "minimum": -0.5, "maximum": 0.25,
+    "repeatedTwice": -0.12, "repeatedWindowHours": 48, "preferredDayPart": 0.04, "gentleWhenStressed": 0.15, "gentleWhenNew": 0.1, "nothingSlower": -0.15
+  }
+}

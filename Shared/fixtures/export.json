@@ -1,0 +1,134 @@
+{
+  "checkIns" : [
+    {
+      "availableMinutes" : 5,
+      "context" : "afterWork",
+      "date" : "2026-12-29T20:30:00Z",
+      "energy" : 2,
+      "id" : "00000000-0000-4000-8000-000000000004",
+      "mood" : "tense",
+      "stress" : 4
+    }
+  ],
+  "document" : {
+    "onboardedAt" : "2026-12-29T20:30:00Z",
+    "preferences" : {
+      "acknowledgedSafetyVersion" : 1,
+      "appearance" : "system",
+      "gentleOnly" : false,
+      "guidance" : {
+        "ambient" : "none",
+        "haptics" : true,
+        "tones" : false,
+        "voice" : false
+      },
+      "notifications" : {
+        "isEnabled" : false,
+        "kinds" : [
+          "windDown",
+          "routine"
+        ],
+        "maxPerDay" : 2,
+        "pausedUntil" : "2026-12-29T20:30:00Z",
+        "quietEnd" : "07:30",
+        "quietStart" : "22:00",
+        "snoozeMinutes" : 15
+      },
+      "readsHealth" : false,
+      "savesMindfulMinutes" : false,
+      "usesCalendar" : false
+    },
+    "profile" : {
+      "dailyMinutes" : 10,
+      "experience" : "new",
+      "goals" : [
+        "switchOff"
+      ],
+      "name" : "Kim",
+      "preferredMinutes" : 3,
+      "schedule" : {
+        "bed" : "23:00",
+        "breaks" : [
+          "12:30"
+        ],
+        "isConfirmed" : false,
+        "isFlexible" : false,
+        "preferredParts" : [
+
+        ],
+        "wake" : "07:00",
+        "workEnd" : "17:30",
+        "workStart" : "09:00",
+        "workdays" : [
+          "friday",
+          "wednesday",
+          "thursday",
+          "monday",
+          "tuesday"
+        ]
+      },
+      "stressFrequency" : "sometimes",
+      "stressfulParts" : [
+        "evening"
+      ]
+    },
+    "routine" : {
+      "slots" : [
+        {
+          "days" : {
+            "rule" : "workdays"
+          },
+          "flexibilityMinutes" : 30,
+          "id" : "00000000-0000-4000-8000-000000000001",
+          "isEnabled" : true,
+          "minutes" : 5,
+          "moment" : "evening",
+          "protocolID" : "long-exhale",
+          "time" : "21:30"
+        },
+        {
+          "days" : {
+            "days" : [
+              "saturday",
+              "sunday"
+            ],
+            "rule" : "custom"
+          },
+          "flexibilityMinutes" : 30,
+          "id" : "00000000-0000-4000-8000-000000000002",
+          "isEnabled" : true,
+          "minutes" : 3,
+          "moment" : "pause",
+          "time" : "11:00"
+        }
+      ]
+    }
+  },
+  "exportedAt" : "2026-12-29T20:30:00Z",
+  "format" : "lento.export",
+  "sessions" : [
+    {
+      "completedSeconds" : 180,
+      "endedAt" : "2026-12-29T20:33:00Z",
+      "feedback" : {
+        "again" : "yes",
+        "feelings" : [
+          "calmer"
+        ],
+        "pace" : "comfortable",
+        "recordedAt" : "2026-12-29T20:30:00Z"
+      },
+      "id" : "00000000-0000-4000-8000-000000000003",
+      "outcome" : "completed",
+      "paceID" : "steady",
+      "plannedSeconds" : 180,
+      "protocolID" : "long-exhale",
+      "protocolVersion" : 1,
+      "source" : "recommendation",
+      "startedAt" : "2026-12-29T20:30:00Z",
+      "stressBefore" : 4,
+      "timeZone" : "Europe/Berlin"
+    }
+  ],
+  "version" : 1
+}

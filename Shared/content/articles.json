@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2026.12.1",
+  "articles": [
+    { "id": "basics", "minutes": 2, "sources": ["zaccaro-2018", "nhs-breathing"], "lastReviewed": "2026-12-27", "reviewStatus": "sourceChecked",
+      "title": { "en": "What conscious breathing is", "de": "Was bewusstes Atmen ist" },
+      "lead": { "en": "You breathe all day without thinking about it. Now and then, you can take over.", "de": "Du atmest den ganzen Tag, ohne daran zu denken. Ab und zu kannst du selbst übernehmen." },
+      "body": [
+        { "en": "Breathing is one of the few body functions that runs by itself and can also be steered on purpose. Conscious breathing means doing the second for a few minutes: noticing the breath, or gently giving it a rhythm.", "de": "Atmen gehört zu den wenigen Körperfunktionen, die von allein laufen und sich trotzdem bewusst steuern lassen. Bewusstes Atmen heißt, das für ein paar Minuten zu tun: den Atem wahrnehmen oder ihm sanft einen Rhythmus geben." },
+        { "en": "You don't need to breathe deeply. A bigger breath is not a better breath, and too much air can make you dizzy. Most people do well with small, quiet breaths that are only a little slower than usual.", "de": "Du musst dafür nicht tief atmen. Ein größerer Atemzug ist kein besserer, und zu viel Luft kann schwindelig machen. Den meisten Menschen tun kleine, leise Atemzüge gut, die nur etwas langsamer sind als sonst." },
+        { "en": "If following a pace feels wrong, let it go. Watching your natural breath is just as valid a session.", "de": "Wenn es sich falsch anfühlt, einem Tempo zu folgen, lass es los. Den natürlichen Atem zu beobachten ist genauso eine vollwertige Session." }
+      ] },
+    { "id": "breathing-rate", "minutes": 2, "sources": ["zaccaro-2018", "meehan-2024", "fincham-2023-placebo"], "lastReviewed": "2026-12-27", "reviewStatus": "sourceChecked",
+      "title": { "en": "How fast is slow?", "de": "Wie schnell ist langsam?" },
+      "lead": { "en": "Research usually calls anything under ten breaths a minute slow.", "de": "In der Forschung gilt meist alles unter zehn Atemzügen pro Minute als langsam." },
+      "body": [
+        { "en": "At rest, most adults take somewhere between 12 and 20 breaths a minute. Studies on slow breathing often use about six. In lento., the paces range from about five and a half to ten.", "de": "In Ruhe atmen die meisten Erwachsenen etwa 12 bis 20 Mal pro Minute. Studien zu langsamem Atmen nutzen oft rund sechs Atemzüge. In lento. reicht das Tempo von etwa fünfeinhalb bis zehn." },
+        { "en": "Around 4.5 to 6.5 breaths a minute, breathing and heart rate tend to rise and fall together. This is easy to measure. Whether it makes people feel better is less clear.", "de": "Bei etwa 4,5 bis 6,5 Atemzügen pro Minute steigen und fallen Atmung und Herzfrequenz oft gemeinsam. Das lässt sich gut messen. Ob es Menschen dadurch besser geht, ist weniger klar." },
+        { "en": "So there is no magic number. The best pace is one you can keep up without effort.", "de": "Es gibt also keine magische Zahl. Das beste Tempo ist eines, das du ohne Anstrengung halten kannst." }
+      ] },
+    { "id": "nervous-system", "minutes": 2, "sources": ["laborde-2022", "zaccaro-2018"], "lastReviewed": "2026-12-27", "reviewStatus": "sourceChecked",
+      "title": { "en": "Breath and the autonomic nervous system", "de": "Atem und autonomes Nervensystem" },
+      "lead": { "en": "The connection is real. It is also more complicated than a switch.", "de": "Die Verbindung gibt es wirklich. Sie ist aber komplizierter als ein Schalter." },
+      "body": [
+        { "en": "The autonomic nervous system regulates things like heartbeat and digestion. Your heart speeds up slightly as you breathe in and slows as you breathe out. Slow breathing makes this swing larger.", "de": "Das autonome Nervensystem regelt zum Beispiel Herzschlag und Verdauung. Beim Einatmen schlägt dein Herz etwas schneller, beim Ausatmen etwas langsamer. Langsames Atmen macht diese Schwankung größer." },
+        { "en": "Researchers read this as a sign of activity in the vagus nerve, which is involved in rest and recovery. A large analysis found the effect during slow breathing and, in fewer studies, shortly afterwards.", "de": "Forschende deuten das als Zeichen für Aktivität des Vagusnervs, der an Ruhe und Erholung beteiligt ist. Eine große Analyse fand den Effekt während des langsamen Atmens und, in weniger Studien, kurz danach." },
+        { "en": "Part of this change is simply mechanical, caused by the slower rhythm itself. You may read that a breath can switch on your vagus nerve instantly. The research does not support a claim that simple.", "de": "Ein Teil dieser Veränderung entsteht schlicht mechanisch durch den langsameren Rhythmus. Manchmal liest man, ein Atemzug schalte den Vagusnerv sofort ein. So einfach gibt die Forschung das nicht her." }
+      ] },
+    { "id": "hrv", "minutes": 2, "sources": ["shaffer-2017", "laborde-2022"], "lastReviewed": "2026-12-27", "reviewStatus": "sourceChecked",
+      "title": { "en": "Heart rate variability", "de": "Herzfrequenzvariabilität" },
+      "lead": { "en": "Your heart does not tick like a metronome, and that is normal.", "de": "Dein Herz tickt nicht wie ein Metronom, und das ist normal." },
+      "body": [
+        { "en": "Heart rate variability, or HRV, describes how much the time between heartbeats varies. It changes with sleep, exercise, alcohol, illness, age, time of day and the way it is measured.", "de": "Die Herzfrequenzvariabilität, kurz HRV, beschreibt, wie stark die Zeit zwischen zwei Herzschlägen schwankt. Sie verändert sich mit Schlaf, Bewegung, Alkohol, Krankheit, Alter, Tageszeit und der Art der Messung." },
+        { "en": "That makes a single value hard to interpret. Comparing yours with someone else's says very little.", "de": "Ein einzelner Wert ist deshalb schwer zu deuten. Der Vergleich mit anderen Menschen sagt nur wenig aus." },
+        { "en": "This is why lento. does not turn HRV into a stress score. If you connect Apple Health, you can look at your own values over time. Your recommendations rely on what you tell the app.", "de": "Deshalb macht lento. aus der HRV keinen Stress-Score. Wenn du Apple Health verbindest, kannst du deine eigenen Werte im Verlauf ansehen. Empfehlungen beruhen auf dem, was du der App sagst." }
+      ] },
+    { "id": "stress-response", "minutes": 2, "sources": ["fincham-2023-meta", "ley-1988"], "lastReviewed": "2026-12-27", "reviewStatus": "sourceChecked",
+      "title": { "en": "What stress does to your breath", "de": "Was Stress mit deinem Atem macht" },
+      "lead": { "en": "Under pressure, breathing often gets faster and shallower.", "de": "Unter Druck wird der Atem oft schneller und flacher." },
+      "body": [
+        { "en": "When something feels demanding, the body gets ready to act. Heart rate and breathing speed up, muscles tense. That is a useful reaction, not a malfunction.", "de": "Wenn etwas fordernd ist, macht sich der Körper bereit. Herzschlag und Atmung werden schneller, Muskeln spannen sich an. Das ist eine nützliche Reaktion, kein Defekt." },
+        { "en": "A slower breath can be one way to mark a pause. It will not solve the cause of the stress, and it does not have to.", "de": "Ein langsamerer Atem kann eine Möglichkeit sein, eine Pause zu setzen. Die Ursache des Stresses löst er nicht, und das muss er auch nicht." },
+        { "en": "For some people, focusing on the breath makes them more tense. That is known in research and says nothing bad about you. Stop, look around, and do something else.", "de": "Manche Menschen werden angespannter, wenn sie sich auf den Atem konzentrieren. Das ist in der Forschung bekannt und sagt nichts Schlechtes über dich. Hör auf, schau dich um und mach etwas anderes." }
+      ] },
+    { "id": "slow-breathing", "minutes": 2, "sources": ["birdee-2023", "meehan-2024", "bentley-2023"], "lastReviewed": "2026-12-27", "reviewStatus": "sourceChecked",
+      "title": { "en": "Does a longer exhale help?", "de": "Hilft längeres Ausatmen?" },
+      "lead": { "en": "It is among the most repeated tips. The evidence is thinner than you would expect.", "de": "Es ist einer der häufigsten Tipps. Die Belege sind dünner, als man denkt." },
+      "body": [
+        { "en": "In a 12-week study with 100 adults, slow breathing lowered self-reported stress. Whether the exhale was longer or just as long as the inhale made no significant difference.", "de": "In einer 12-wöchigen Studie mit 100 Erwachsenen senkte langsames Atmen den selbst berichteten Stress. Ob das Ausatmen länger oder gleich lang war, machte keinen signifikanten Unterschied." },
+        { "en": "Studies on heart rate variability disagree. Some see an advantage for longer exhales, others for equal breaths, others none.", "de": "Studien zur Herzfrequenzvariabilität widersprechen sich. Manche sehen Vorteile beim längeren Ausatmen, andere bei gleich langen Atemzügen, andere gar keine." },
+        { "en": "What you find comfortable is a good enough reason to choose one over the other.", "de": "Was du als angenehm empfindest, ist Grund genug, dich für eines zu entscheiden." }
+      ] },
+    { "id": "state-of-research", "minutes": 3, "sources": ["fincham-2023-meta", "groehn-2026", "fincham-2023-placebo", "bentley-2023"], "lastReviewed": "2026-12-27", "reviewStatus": "sourceChecked",
+      "title": { "en": "Where the research stands", "de": "Wo die Forschung steht" },
+      "lead": { "en": "Encouraging overall, with one result everyone should know about.", "de": "Insgesamt ermutigend, mit einem Ergebnis, das alle kennen sollten." },
+      "body": [
+        { "en": "Two meta-analyses, from 2023 and 2026, combined randomised studies on breathing exercises. Both found small to moderate improvements in stress compared with control groups.", "de": "Zwei Metaanalysen von 2023 und 2026 fassten kontrollierte Studien zu Atemübungen zusammen. Beide fanden kleine bis moderate Verbesserungen beim Stress gegenüber Kontrollgruppen." },
+        { "en": "Then there is a trial with 400 people. One group breathed at 5.5 breaths a minute, the other at 12, and nobody knew which one was the real exercise. Both groups felt better after four weeks, by the same amount.", "de": "Und dann gibt es eine Studie mit 400 Personen. Eine Gruppe atmete 5,5 Mal pro Minute, die andere 12 Mal, und niemand wusste, welche die eigentliche Übung war. Beiden Gruppen ging es nach vier Wochen besser, und zwar gleich viel." },
+        { "en": "That could mean the exact pace matters less than taking the time. It could also mean people improved for other reasons. We don't know yet.", "de": "Das könnte bedeuten, dass das genaue Tempo weniger zählt, als sich die Zeit zu nehmen. Es könnte auch heißen, dass es den Menschen aus anderen Gründen besser ging. Noch wissen wir es nicht." },
+        { "en": "Regular practice shows up in several analyses: more minutes per week went along with larger effects, and very short sessions were less often effective.", "de": "Regelmäßiges Üben taucht in mehreren Auswertungen auf: Mehr Minuten pro Woche gingen mit größeren Effekten einher, und sehr kurze Sessions waren seltener wirksam." }
+      ] },
+    { "id": "limits", "minutes": 2, "sources": ["schumer-2018", "fincham-2023-meta", "bentley-2023"], "lastReviewed": "2026-12-27", "reviewStatus": "sourceChecked",
+      "title": { "en": "What we don't know", "de": "Was wir nicht wissen" },
+      "lead": { "en": "Three limits worth keeping in mind.", "de": "Drei Grenzen, die du im Kopf behalten kannst." },
+      "body": [
+        { "en": "Many studies are small, and people usually know which exercise they are doing. Expectation can shape how they rate themselves. Studies without a result are also published less often, which makes the picture look better than it is.", "de": "Viele Studien sind klein, und die Teilnehmenden wissen meist, welche Übung sie machen. Erwartungen können beeinflussen, wie sie sich selbst einschätzen. Außerdem werden Studien ohne Ergebnis seltener veröffentlicht, wodurch das Bild besser wirkt, als es ist." },
+        { "en": "The sessions in lento. are often shorter than the ones that were studied. A two-minute pause may be pleasant, but it has not been shown to do what ten minutes a day did in a trial.", "de": "Die Sessions in lento. sind oft kürzer als die untersuchten. Eine Zwei-Minuten-Pause kann angenehm sein, aber es ist nicht belegt, dass sie dasselbe bewirkt wie zehn Minuten täglich in einer Studie." },
+        { "en": "Our recommendations follow fixed rules based on your input. The breathing techniques have been studied. The way lento. picks one for you has not been tested clinically.", "de": "Unsere Empfehlungen folgen festen Regeln, die auf deinen Angaben beruhen. Die Atemtechniken wurden untersucht. Wie lento. eine davon für dich auswählt, wurde nicht klinisch geprüft." }
+      ] },
+    { "id": "safety", "minutes": 1, "sources": ["ley-1988", "balban-2023", "nhs-breathing"], "lastReviewed": "2026-12-27", "reviewStatus": "sourceChecked",
+      "title": { "en": "Breathing safely", "de": "Sicher atmen" },
+      "lead": { "en": "Gentle breathing is low-risk for most people. A few things still matter.", "de": "Sanftes Atmen ist für die meisten Menschen risikoarm. Ein paar Dinge zählen trotzdem." },
+      "body": [
+        { "en": "Never practise while driving, in or near water, or where dizziness could be dangerous. Sit or lie down if you can.", "de": "Übe nie beim Autofahren, im oder am Wasser oder dort, wo Schwindel gefährlich werden könnte. Setz oder leg dich hin, wenn du kannst." },
+        { "en": "Stop if you feel dizzy, short of breath, in pain or more anxious. Let your breath return to normal. If symptoms are strong or don't pass, seek medical help.", "de": "Hör auf, wenn dir schwindelig wird, du schlecht Luft bekommst, Schmerzen hast oder ängstlicher wirst. Lass den Atem wieder normal werden. Wenn die Beschwerden stark sind oder nicht nachlassen, hol dir medizinische Hilfe." },
+        { "en": "lento. leaves out breath holds and fast breathing on purpose. If you are pregnant or have a heart, lung, neurological or panic condition, ask a doctor what suits you.", "de": "lento. verzichtet bewusst auf Luftanhalten und schnelles Atmen. Wenn du schwanger bist oder eine Herz-, Lungen-, neurologische oder Panikerkrankung hast, frag eine Ärztin oder einen Arzt, was für dich passt." }
+      ] }
+  ]
+}

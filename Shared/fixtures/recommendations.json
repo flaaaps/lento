@@ -1,0 +1,16 @@
+{
+  "description": "Contexts and the recommendation they must lead to. Partial profiles are filled with defaults.",
+  "timeZone": "Europe/Berlin",
+  "cases": [
+    { "name": "Nothing known, midday", "now": "2026-12-29T13:00:00+01:00", "expect": { "maxMinutes": 3, "gentle": true, "firstReason": "simpleStart" } },
+    { "name": "Late evening", "now": "2026-12-29T21:45:00+01:00", "profile": { "experience": "some" }, "expect": { "protocol": "long-exhale", "firstReason": "evening" } },
+    { "name": "Very stressed at noon", "now": "2026-12-29T12:00:00+01:00", "profile": { "experience": "regular" }, "checkIn": { "stress": 5 }, "expect": { "category": "relax", "gentle": true, "maxMinutes": 5, "firstReason": "highStress" } },
+    { "name": "Needs to concentrate", "now": "2026-12-29T14:00:00+01:00", "profile": { "goals": ["focus"], "experience": "some", "preferredMinutes": 5 }, "checkIn": { "context": "study" }, "expect": { "protocol": "even-breath", "firstReason": "context" } },
+    { "name": "One minute", "now": "2026-12-29T14:00:00+01:00", "checkIn": { "availableMinutes": 1 }, "expect": { "maxMinutes": 1, "firstReason": "shortOnTime" } },
+    { "name": "Meeting in ten minutes", "now": "2026-12-29T09:50:00+01:00", "profile": { "experience": "some", "preferredMinutes": 10 }, "busy": [["2026-12-29T10:00:00+01:00", "2026-12-29T11:00:00+01:00"]], "expect": { "protocol": "small-pause", "maxMinutes": 8, "firstReason": "beforeCommitment" } },
+    { "name": "After work, hours confirmed", "now": "2026-12-29T18:00:00+01:00", "profile": { "experience": "some", "schedule": { "isConfirmed": true } }, "expect": { "protocol": "long-exhale", "firstReason": "afterWork" } },
+    { "name": "Same time without confirmed hours makes no claim about work", "now": "2026-12-29T18:00:00+01:00", "profile": { "experience": "some" }, "expect": { "firstReason": "neutral" } },
+    { "name": "Old check-in is ignored", "now": "2026-12-29T18:00:00+01:00", "profile": { "experience": "some" }, "checkIn": { "stress": 5, "minutesAgo": 300 }, "expect": { "firstReason": "neutral" } },
+    { "name": "Gentle mode", "now": "2026-12-29T21:45:00+01:00", "profile": { "experience": "regular" }, "gentleOnly": true, "expect": { "gentle": true, "firstReason": "evening" } }
+  ]
+}

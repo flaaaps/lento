@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2026.12.1",
+  "policyVersion": 1,
+  "reviewStatus": "sourceChecked",
+  "lastReviewed": "2026-12-27",
+  "minimumReviewStatus": "sourceChecked",
+  "publicReleaseReviewStatus": "expertReviewed",
+  "limits": {
+    "minBreathsPerMinute": 4.5,
+    "maxBreathsPerMinute": 12,
+    "minInhaleSeconds": 2.5,
+    "maxInhaleSeconds": 6,
+    "maxExhaleSeconds": 8,
+    "maxHoldSeconds": 0,
+    "maxExhaleToInhaleRatio": 2,
+    "maxSessionMinutes": 20,
+    "uncomfortableCooldownDays": 14,
+    "gentleOnlyMinBreathsPerMinute": 6.5
+  },
+  "texts": {
+    "principle": { "en": "Your comfort comes before the pace on screen. If you need to breathe differently, do.", "de": "Dein Wohlbefinden geht vor dem Tempo auf dem Bildschirm. Wenn du anders atmen musst, atme anders." },
+    "notDuring": [
+      { "en": "While driving or cycling, or operating machinery", "de": "Beim Autofahren, Radfahren oder Bedienen von Maschinen" },
+      { "en": "In or near water, including the bath", "de": "Im oder am Wasser, auch nicht in der Badewanne" },
+      { "en": "Anywhere a moment of dizziness could be dangerous", "de": "Überall, wo ein kurzer Schwindel gefährlich werden könnte" }
+    ],
+    "stopWhen": [
+      { "en": "You feel dizzy or light-headed", "de": "Dir wird schwindelig oder flau" },
+      { "en": "You feel short of breath", "de": "Du bekommst schlecht Luft" },
+      { "en": "Something hurts, or your fingers or lips tingle", "de": "Etwas tut weh, oder Finger oder Lippen kribbeln" },
+      { "en": "You feel more anxious than before", "de": "Du fühlst dich ängstlicher als vorher" }
+    ],
+    "stopAdvice": { "en": "End the session and let your breath return to normal. If symptoms are strong or don't pass, seek medical help.", "de": "Beende die Session und lass deinen Atem wieder normal werden. Wenn die Beschwerden stark sind oder nicht nachlassen, hol dir medizinische Hilfe." },
+    "consult": { "en": "Talk to a doctor first if you are pregnant, have a heart, lung or neurological condition, have had panic attacks or fainting, or are unsure for any other reason. lento. cannot judge what is right for you medically.", "de": "Sprich vorher mit einer Ärztin oder einem Arzt, wenn du schwanger bist, eine Herz-, Lungen- oder neurologische Erkrankung hast, Panikattacken oder Ohnmachten kennst oder aus einem anderen Grund unsicher bist. lento. kann nicht beurteilen, was medizinisch für dich richtig ist." },
+    "emergency": { "en": "Chest pain, severe breathlessness, or thoughts of harming yourself need immediate help. Call your local emergency number, 112 in the EU. A breathing exercise is not a substitute.", "de": "Bei Brustschmerzen, starker Atemnot oder Gedanken, dir etwas anzutun, brauchst du sofort Hilfe. Ruf den Notruf, in der EU die 112. Eine Atemübung ist kein Ersatz." },
+    "notMedical": { "en": "lento. supports everyday wellbeing. It does not diagnose, treat or measure anything medical.", "de": "lento. unterstützt dein Wohlbefinden im Alltag. Die App stellt keine Diagnosen, behandelt nichts und misst nichts Medizinisches." }
+  },
+  "restrictions": [
+    { "id": "comfort-first", "text": { "en": "Keep the breath small enough to stay comfortable.", "de": "Halte den Atem so klein, dass er angenehm bleibt." } },
+    { "id": "stop-if-unwell", "text": { "en": "Stop if you feel dizzy, breathless or unwell.", "de": "Hör auf, wenn dir schwindelig wird, du schlecht Luft bekommst oder dich unwohl fühlst." } },
+    { "id": "not-when-gentle", "text": { "en": "Not offered while “Keep it gentle” is on.", "de": "Wird nicht angeboten, solange „Sanft halten“ aktiv ist." } }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lento.app/schemas/safety-policy.json",
+  "title": "Safety policy",
+  "description": "Hard limits. No other rule may loosen them.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "contentVersion",
+    "policyVersion",
+    "reviewStatus",
+    "lastReviewed",
+    "minimumReviewStatus",
+    "publicReleaseReviewStatus",
+    "limits",
+    "texts",
+    "restrictions"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "contentVersion": {
+      "type": "string",
+      "minLength": 1
+    },
+    "policyVersion": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "reviewStatus": {
+      "$ref": "#/$defs/reviewStatus"
+    },
+    "lastReviewed": {
+      "$ref": "#/$defs/day"
+    },
+    "minimumReviewStatus": {
+      "$ref": "#/$defs/reviewStatus"
+    },
+    "publicReleaseReviewStatus": {
+      "const": "expertReviewed"
+    },
+    "limits": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "minBreathsPerMinute",
+        "maxBreathsPerMinute",
+        "minInhaleSeconds",
+        "maxInhaleSeconds",
+        "maxExhaleSeconds",
+        "maxHoldSeconds",
+        "maxExhaleToInhaleRatio",
+        "maxSessionMinutes",
+        "uncomfortableCooldownDays",
+        "gentleOnlyMinBreathsPerMinute"
+      ],
+      "properties": {
+        "minBreathsPerMinute": {
+          "type": "number",
+          "minimum": 4
+        },
+        "maxBreathsPerMinute": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 16
+        },
+        "minInhaleSeconds": {
+          "type": "number",
+          "minimum": 1
+        },
+        "maxInhaleSeconds": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 8
+        },
+        "maxExhaleSeconds": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 10
+        },
+        "maxHoldSeconds": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "maxExhaleToInhaleRatio": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 3
+        },
+        "maxSessionMinutes": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 30
+        },
+        "uncomfortableCooldownDays": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "gentleOnlyMinBreathsPerMinute": {
+          "type": "number",
+          "minimum": 6
+        }
+      }
+    },
+    "texts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "principle",
+        "notDuring",
+        "stopWhen",
+        "stopAdvice",
+        "consult",
+        "emergency",
+        "notMedical"
+      ],
+      "properties": {
+        "principle": {
+          "$ref": "#/$defs/text"
+        },
+        "notDuring": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          },
+          "minItems": 1
+        },
+        "stopWhen": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          },
+          "minItems": 1
+        },
+        "stopAdvice": {
+          "$ref": "#/$defs/text"
+        },
+        "consult": {
+          "$ref": "#/$defs/text"
+        },
+        "emergency": {
+          "$ref": "#/$defs/text"
+        },
+        "notMedical": {
+          "$ref": "#/$defs/text"
+        }
+      }
+    },
+    "restrictions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "text"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/id"
+          },
+          "text": {
+            "$ref": "#/$defs/text"
+          }
+        }
+      },
+      "minItems": 1
+    }
+  },
+  "$defs": {
+    "text": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "en",
+        "de"
+      ],
+      "properties": {
+        "en": {
+          "type": "string",
+          "minLength": 1
+        },
+        "de": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "description": "Every text exists in every supported language."
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "day": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "reviewStatus": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "sourceChecked",
+        "expertReviewed"
+      ],
+      "description": "draft: unchecked. sourceChecked: compared with the published source. expertReviewed: signed off by a qualified person."
+    }
+  }
+}
