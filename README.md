@@ -56,7 +56,7 @@ LentoCore/      Swift Package: Regeln und Engines, nur Foundation
 Shared/         JSON-Inhalte, Schemas und Fixtures, auch für Android
 AppTests/       Tests in der App (Speicher, Session, Links, Farben, Klang)
 UITests/        Abläufe, Bedienungshilfen, Screenshot-Tour
-Brand/          Logo-Varianten als SVG
+Brand/          Logo-Varianten als SVG, nicht unter MIT
 Docs/           Bilder für die Dokumentation
 Scripts/        Bauen, Testen, Prüfen, Marke rendern
 ```
@@ -114,6 +114,8 @@ Die vollständige Liste steht in der [Roadmap](ROADMAP.md#vor-der-veröffentlich
 
 ## Rechte
 
-lento. steht unter der [MIT-Lizenz](LICENSE).
+Der Code und die Inhalte stehen unter der [MIT-Lizenz](LICENSE).
+
+**Davon ausgenommen** sind das Logo und das App-Icon, also der Ordner `Brand/` und `App/Resources/Assets.xcassets/AppIcon.appiconset/`. Dafür gilt [Brand/LICENSE](Brand/LICENSE): alle Rechte vorbehalten. Wer eine eigene Version veröffentlicht, ersetzt Name, Logo und Icon.
 
 Klänge werden im Code berechnet, Logo und Grafiken sind für dieses Projekt entstanden, Symbole stammen aus SF Symbols und sind an Apple-Plattformen gebunden.

@@ -1,0 +1,13 @@
+Copyright (c) 2026 juli. All rights reserved.
+
+The MIT License in the root of this repository does NOT cover the lento. brand:
+
+- the files in this folder (Brand/)
+- the app icon (App/Resources/Assets.xcassets/AppIcon.appiconset/)
+
+You may not use, copy, modify or distribute these files without written
+permission. Building the unchanged app for yourself is fine.
+
+The code that draws the logo is MIT licensed like the rest of the code. That
+does not include permission to use the logo it draws, or the name "lento.",
+for your own product. If you publish your own version, please replace both.
