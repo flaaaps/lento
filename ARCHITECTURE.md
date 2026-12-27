@@ -80,6 +80,8 @@ Beispiel, warum das Limit bei Feedback wichtig ist: Auch wer „Langes Ausatmen�
 
 `CalendarTreatment` entscheidet an einer einzigen Stelle, ob ein Eintrag Zeit belegt. Ganztägige, abgelehnte, abgesagte, als frei markierte Einträge und solche ohne Dauer zählen nicht. Die Planung (`busyIntervals`) und die Seite „Ansehen, was lento. sieht“ (`entries`) nutzen dieselbe Entscheidung.
 
+Ausgeschaltete Kalender stehen als `excludedCalendars` in den Einstellungen und werden gar nicht abgefragt. Gespeichert sind die Ausnahmen, damit neue Kalender zunächst zählen. Sind alle aus, gibt es keine Verfügbarkeit: Nichts zu wissen ist etwas anderes als frei zu sein. iOS kann einem Kalender nach einer vollständigen Synchronisierung eine neue Kennung geben, dann ist er wieder an.
+
 | Wofür | Wirkung |
 |---|---|
 | Routine | 5 Minuten Abstand zu Terminen. Ohne Platz verschiebt sich die Session innerhalb ihres Spielraums oder entfällt an dem Tag |

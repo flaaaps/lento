@@ -124,6 +124,11 @@ final class JourneyTests: XCTestCase {
         let entry = { (text: String) in app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS %@", text)).firstMatch }
         XCTAssertTrue(entry("Design Review").waitForExistence(timeout: 5))
         XCTAssertTrue(entry("Ignored, because you declined").exists)
+        app.flip("calendar-toggle-Team")
+        XCTAssertTrue(entry("Design Review").waitForNonExistence(timeout: 5))
+        XCTAssertTrue(entry("Zahnärztin").exists)
+        app.flip("calendar-toggle-Team")
+        XCTAssertTrue(entry("Design Review").waitForExistence(timeout: 5))
         app.buttons["Done"].firstMatch.tap()
         XCTAssertTrue(entry("Design Review").waitForNonExistence(timeout: 5))
     }

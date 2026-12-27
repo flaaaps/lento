@@ -221,6 +221,16 @@
         }
       }
     },
+    "All calendars are off, so lento. doesn't look at any appointments." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle Kalender sind aus. lento. schaut sich deshalb keine Termine an."
+          }
+        }
+      }
+    },
     "All day" : {
       "localizations" : {
         "de" : {
@@ -267,6 +277,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%@ belegt, ein voller Tag"
+          }
+        }
+      }
+    },
+    "Calendars" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kalender"
           }
         }
       }
@@ -351,12 +371,32 @@
         }
       }
     },
+    "lento. doesn't read calendars that are off. New ones start switched on." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ausgeschaltete Kalender liest lento. nicht. Neue sind zunächst an."
+          }
+        }
+      }
+    },
     "%lld of 5" : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "%lld von 5"
+          }
+        }
+      }
+    },
+    "%lld of %lld on" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld von %2$lld an"
           }
         }
       }
@@ -3882,12 +3922,12 @@
         }
       }
     },
-    "These are the entries lento. can see today and in the next six days, from every calendar on this device." : {
+    "These are the entries lento. can see today and in the next six days." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Diese Einträge sieht lento. für heute und die nächsten sechs Tage, aus allen Kalendern auf diesem Gerät."
+            "value" : "Diese Einträge sieht lento. für heute und die nächsten sechs Tage."
           }
         }
       }

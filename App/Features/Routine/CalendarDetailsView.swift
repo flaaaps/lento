@@ -14,12 +14,14 @@ struct CalendarDetailsButton: View {
     }
 }
 
-/// Every calendar entry lento. looks at, whether it counts, and what happens with it.
+/// Every calendar entry lento. looks at, whether it counts, and what happens with it. Calendars can be switched off here.
 struct CalendarDetailsView: View {
     @Environment(AppModel.self) private var model
     @Environment(\.dismiss) private var dismiss
     /// Lives only as long as this page.
     @State private var entries: [CalendarEntry]?
+    @State private var calendars: [CalendarSource] = []
+    @State private var showsCalendars: Bool?
 
     private var today: Date { model.calendar.startOfDay(for: model.now) }
     private var days: [DateInterval] {
@@ -31,11 +33,14 @@ struct CalendarDetailsView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: Spacing.section) {
                     VStack(alignment: .leading, spacing: 10) {
-                        Text("These are the entries lento. can see today and in the next six days, from every calendar on this device.")
+                        Text("These are the entries lento. can see today and in the next six days.")
                         Text("Titles are only loaded for this page. lento. doesn't save them or use them for your plan, and nothing leaves your device.").foregroundStyle(.lentoSecondary)
                     }
+                    if !calendars.isEmpty { choice }
                     if let entries {
-                        if entries.isEmpty {
+                        if !calendars.isEmpty, !calendars.contains(where: model.isUsed) {
+                            Text("All calendars are off, so lento. doesn't look at any appointments.").accessibilityIdentifier("calendar-all-off")
+                        } else if entries.isEmpty {
                             Text("There's nothing in your calendar for these days.").accessibilityIdentifier("calendar-empty")
                         } else {
                             ForEach(days, id: \.start) { day in section(day, entries: entries.filter { $0.start < day.end && ($0.end > day.start || $0.start >= day.start) }) }
@@ -55,8 +60,46 @@ struct CalendarDetailsView: View {
         }
         .tint(.lentoAccent)
         .task(id: today) {
-            entries = await model.calendarEntries()
-            for await _ in model.services.calendar.changes { entries = await model.calendarEntries() }
+            await load()
+            for await _ in model.services.calendar.changes { await load() }
+        }
+    }
+
+    private func load() async {
+        calendars = model.calendars
+        entries = await model.calendarEntries()
+    }
+
+    // MARK: Which calendars
+
+    private var choice: some View {
+        // A handful is easier to see than to unfold.
+        DisclosureGroup(isExpanded: Binding(get: { showsCalendars ?? (calendars.count <= 6) }, set: { showsCalendars = $0 })) {
+            VStack(alignment: .leading, spacing: 4) {
+                ForEach(calendars) { calendar in
+                    Toggle(isOn: Binding(get: { model.isUsed(calendar) }, set: { value in Task { await model.use(calendar, value); await load() } })) {
+                        HStack(alignment: .firstTextBaseline, spacing: 12) {
+                            Circle().fill(calendar.color).frame(width: 9, height: 9).accessibilityHidden(true)
+                            VStack(alignment: .leading, spacing: 2) {
+                                Text(calendar.name)
+                                if !calendar.account.isEmpty { Text(calendar.account).font(.subheadline).foregroundStyle(.lentoSecondary) }
+                            }
+                        }
+                    }
+                    .padding(.vertical, 6)
+                    .padding(.trailing, 2)
+                    .accessibilityIdentifier("calendar-toggle-\(calendar.id)")
+                    Hairline()
+                }
+                Text("lento. doesn't read calendars that are off. New ones start switched on.").font(.subheadline).foregroundStyle(.lentoSecondary).padding(.top, 8)
+            }
+            .padding(.top, 8)
+        } label: {
+            VStack(alignment: .leading, spacing: 4) {
+                Text("Calendars").font(.lentoTitle).foregroundStyle(.lentoText)
+                Text("\(calendars.count(where: model.isUsed)) of \(calendars.count) on").font(.subheadline).foregroundStyle(.lentoSecondary)
+            }
+            .multilineTextAlignment(.leading)
         }
     }
 

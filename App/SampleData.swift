@@ -49,11 +49,19 @@ final class SampleCalendar: CalendarService {
         return permission
     }
 
-    func busyIntervals(in range: DateInterval) async -> [BusyInterval] {
-        await entries(in: range).filter { $0.treatment == .counts }.map { BusyInterval(start: $0.start, end: $0.end) }
+    var calendars: [CalendarSource] {
+        permission == .granted ? [
+            CalendarSource(id: "Geburtstage", name: "Geburtstage", account: "iCloud", color: .pink),
+            CalendarSource(id: "Privat", name: "Privat", account: "iCloud", color: .blue),
+            CalendarSource(id: "Team", name: "Team", account: "Google", color: .orange)
+        ].sorted { ($0.account, $0.name) < ($1.account, $1.name) } : []
     }
 
-    func entries(in range: DateInterval) async -> [CalendarEntry] {
+    func busyIntervals(in range: DateInterval, excluding: Set<String>) async -> [BusyInterval] {
+        await entries(in: range, excluding: excluding).filter { $0.treatment == .counts }.map { BusyInterval(start: $0.start, end: $0.end) }
+    }
+
+    func entries(in range: DateInterval, excluding: Set<String>) async -> [CalendarEntry] {
         guard permission == .granted else { return [] }
         let day = 24 * 60
         return [
@@ -63,7 +71,7 @@ final class SampleCalendar: CalendarService {
             entry("Newsletter", "Team", .orange, at: 170, minutes: 30, isDeclined: true),
             entry("Mika", "Geburtstage", .pink, at: day, minutes: day, isAllDay: true),
             entry("Zug nach Hamburg", "Privat", .blue, at: day + 60, minutes: 150, isMarkedFree: true)
-        ]
+        ].filter { !excluding.contains($0.calendarName) }
     }
 
     private func entry(_ title: String, _ calendarName: String, _ color: Color, at offset: Int, minutes: Int, isAllDay: Bool = false, isMarkedFree: Bool = false, isDeclined: Bool = false) -> CalendarEntry {

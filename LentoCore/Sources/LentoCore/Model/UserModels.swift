@@ -74,6 +74,9 @@ public struct UserPreferences: Codable, Hashable, Sendable {
     public var gentleOnly = false
     public var appearance: AppearancePreference = .system
     public var usesCalendar = false
+    /// Calendars that are not read, by the identifier the system gives them. Kept as exclusions so a new calendar counts
+    /// until someone says otherwise. Only means something on this device.
+    public var excludedCalendars: Set<String> = []
     public var savesMindfulMinutes = false
     public var readsHealth = false
     public var notifications = NotificationPreferences()

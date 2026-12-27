@@ -69,6 +69,8 @@ final class ScreenTour: XCTestCase {
         save("32-calendar-connected")
         app.tap("calendar-details")
         save("33-calendar")
+        app.flip("calendar-toggle-Team")
+        save("35-calendar-off")
         app.swipeUp()
         save("34-calendar-lower")
         app.buttons[language == "de" ? "Fertig" : "Done"].firstMatch.tap()

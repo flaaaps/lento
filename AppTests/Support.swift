@@ -45,8 +45,9 @@ final class RevocableCalendar: CalendarService {
     }
 
     /// Answers even without permission, so the app itself has to stop asking.
-    func busyIntervals(in range: DateInterval) async -> [BusyInterval] { [BusyInterval(start: range.start + 3600, end: range.start + 7200)] }
-    func entries(in range: DateInterval) async -> [CalendarEntry] {
+    let calendars = [CalendarSource(id: "home", name: "Home", account: "Local", color: .blue)]
+    func busyIntervals(in range: DateInterval, excluding: Set<String>) async -> [BusyInterval] { [BusyInterval(start: range.start + 3600, end: range.start + 7200)] }
+    func entries(in range: DateInterval, excluding: Set<String>) async -> [CalendarEntry] {
         [CalendarEntry(id: "1", title: "Private", calendarName: "Home", color: .blue, start: range.start + 3600, end: range.start + 7200, treatment: .counts)]
     }
 }

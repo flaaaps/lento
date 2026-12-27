@@ -20,6 +20,13 @@ import XCTest
         element.tap()
     }
 
+    /// The switch itself sits at the end of its row. Tapping the middle of the row does nothing.
+    func flip(_ identifier: String, file: StaticString = #filePath, line: UInt = #line) {
+        let element = element(identifier)
+        XCTAssertTrue(element.waitForExistence(timeout: 4), "\(identifier) is missing", file: file, line: line)
+        element.coordinate(withNormalizedOffset: CGVector(dx: 0.92, dy: 0.5)).tap()
+    }
+
     func expect(_ identifier: String, timeout: Double = 8, file: StaticString = #filePath, line: UInt = #line) {
         XCTAssertTrue(element(identifier).waitForExistence(timeout: timeout), "\(identifier) is missing", file: file, line: line)
     }

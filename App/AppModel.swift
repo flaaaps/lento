@@ -191,7 +191,19 @@ final class AppModel {
     /// What the calendar looks like to lento., for showing it. Handed to the caller and not kept here.
     func calendarEntries() async -> [CalendarEntry] {
         guard preferences.usesCalendar, services.calendar.permission == .granted, let range = calendarRange else { return [] }
-        return await services.calendar.entries(in: range).sorted { ($0.start, $0.end, $0.id) < ($1.start, $1.end, $1.id) }
+        return await services.calendar.entries(in: range, excluding: preferences.excludedCalendars).sorted { ($0.start, $0.end, $0.id) < ($1.start, $1.end, $1.id) }
+    }
+
+    var calendars: [CalendarSource] { preferences.usesCalendar ? services.calendar.calendars : [] }
+
+    func isUsed(_ calendar: CalendarSource) -> Bool { !preferences.excludedCalendars.contains(calendar.id) }
+
+    /// Switches one calendar on or off. Plan, suggestion and reminders follow right away.
+    func use(_ calendar: CalendarSource, _ isUsed: Bool) async {
+        update { if isUsed { $0.preferences.excludedCalendars.remove(calendar.id) } else { $0.preferences.excludedCalendars.insert(calendar.id) } }
+        availability = await loadAvailability()
+        refresh()
+        scheduleReplanning()
     }
 
     func disconnectCalendar() {
@@ -209,7 +221,10 @@ final class AppModel {
     // MARK: Data
 
     func exportData() throws -> Data {
-        try LentoExport(exportedAt: services.time.now, document: document, sessions: sessions, checkIns: checkIns).encoded()
+        var document = document
+        // Identifiers of this device's calendars are of no use anywhere else.
+        document.preferences.excludedCalendars = []
+        return try LentoExport(exportedAt: services.time.now, document: document, sessions: sessions, checkIns: checkIns).encoded()
     }
 
     /// Adds what is missing. Existing entries with the same identifier are replaced by the imported version.
@@ -219,6 +234,7 @@ final class AppModel {
         var document = imported.document
         // Permissions belong to this device, not to a file.
         document.preferences.usesCalendar = preferences.usesCalendar
+        document.preferences.excludedCalendars = preferences.excludedCalendars
         document.preferences.savesMindfulMinutes = preferences.savesMindfulMinutes
         document.preferences.readsHealth = preferences.readsHealth
         document.preferences.notifications.isEnabled = preferences.notifications.isEnabled
@@ -255,7 +271,9 @@ final class AppModel {
 
     private func loadAvailability() async -> CalendarAvailability? {
         guard preferences.usesCalendar, calendarPermission == .granted, let range = calendarRange else { return nil }
-        return CalendarAvailability(range: range, events: await services.calendar.busyIntervals(in: range))
+        // Without a single calendar we know nothing, which is not the same as a free week.
+        guard services.calendar.calendars.contains(where: { !preferences.excludedCalendars.contains($0.id) }) else { return nil }
+        return CalendarAvailability(range: range, events: await services.calendar.busyIntervals(in: range, excluding: preferences.excludedCalendars))
     }
 
     /// Today and the six days after it. Nothing outside of this is read.

@@ -83,6 +83,33 @@ import Testing
         #expect(await app.model.calendarEntries().isEmpty)
     }
 
+    @Test func calendarsCanBeSwitchedOff() async throws {
+        let app = try TestApp()
+        #expect(app.model.calendars.isEmpty)
+        #expect(await app.model.connectCalendar())
+        let calendars = app.model.calendars
+        #expect(calendars.count == 3 && calendars.allSatisfy(app.model.isUsed), "Everything counts until someone says otherwise")
+        let team = try #require(calendars.first { $0.name == "Team" })
+        let before = try #require(app.model.availability)
+
+        await app.model.use(team, false)
+        let entries = await app.model.calendarEntries()
+        #expect(!entries.isEmpty && !entries.contains { $0.calendarName == "Team" })
+        #expect(try #require(app.model.availability).busy.count < before.busy.count)
+        #expect(try app.store.load().document.preferences.excludedCalendars == [team.id], "Remembered for the next launch")
+        #expect(!String(decoding: try app.model.exportData(), as: UTF8.self).contains(team.id), "Means nothing on another device")
+
+        // The choice belongs to this device and survives an import.
+        _ = try app.model.importData(TestApp().model.exportData())
+        #expect(!app.model.isUsed(team))
+
+        for calendar in calendars { await app.model.use(calendar, false) }
+        #expect(app.model.availability == nil, "Knowing nothing is not the same as being free")
+        #expect(app.model.recommendation?.signals.contains(.calendar) == false)
+        for calendar in calendars { await app.model.use(calendar, true) }
+        #expect(app.model.availability == before)
+    }
+
     @Test func calendarTitlesStayOutOfTheData() async throws {
         let app = try TestApp()
         app.model.update { $0.routine = RoutineSuggester.suggest(for: $0.profile) }

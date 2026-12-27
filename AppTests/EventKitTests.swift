@@ -35,7 +35,7 @@ import Testing
 
         let service = EventKitCalendarService()
         let range = DateInterval(start: day, duration: 7 * 86_400)
-        let entries = await service.entries(in: range).filter { $0.calendarName == "lento tests" }
+        let entries = await service.entries(in: range, excluding: []).filter { $0.calendarName == "lento tests" }
         func treatments(_ title: String) -> [CalendarTreatment] { entries.filter { $0.title == title }.map(\.treatment) }
         #expect(treatments("Appointment") == [.counts])
         #expect(treatments("Every day") == [.counts, .counts, .counts])
@@ -44,9 +44,14 @@ import Testing
         if calendar.supportedEventAvailabilities.contains(.free) { #expect(treatments("Free") == [.markedFree]) }
         #expect(Set(entries.map(\.id)).count == entries.count, "Repeating entries can be told apart")
 
-        let busy = await service.busyIntervals(in: range)
+        let busy = await service.busyIntervals(in: range, excluding: [])
         #expect(entries.filter { $0.treatment == .counts }.allSatisfy { entry in busy.contains { $0.start == entry.start && $0.end == entry.end } })
         #expect(busy.count < entries.count)
+
+        let own = try #require(service.calendars.first { $0.name == "lento tests" })
+        #expect(await service.entries(in: range, excluding: [own.id]).allSatisfy { $0.calendarName != "lento tests" })
+        #expect(await service.busyIntervals(in: range, excluding: [own.id]).count == busy.count - entries.count { $0.treatment == .counts })
+        #expect(await service.entries(in: range, excluding: Set(service.calendars.map(\.id))).isEmpty, "Everything off means nothing is read, not everything")
     }
 }
 #endif

@@ -172,7 +172,8 @@ struct CalendarConnection: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
             if model.preferences.usesCalendar, model.calendarPermission == .granted {
-                Text("Sessions move around your appointments.").foregroundStyle(.lentoSecondary)
+                let readsAny = model.preferences.excludedCalendars.isEmpty || model.calendars.contains(where: model.isUsed)
+                Text(readsAny ? "Sessions move around your appointments." : "All calendars are off, so lento. doesn't look at any appointments.").foregroundStyle(.lentoSecondary)
                 CalendarDetailsButton()
                 Button("Stop using the calendar") { model.disconnectCalendar() }.buttonStyle(QuietButtonStyle()).padding(.leading, -12)
             } else if model.calendarPermission == .denied {

@@ -291,6 +291,12 @@
         "usesCalendar": {
           "type": "boolean"
         },
+        "excludedCalendars": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
         "savesMindfulMinutes": {
           "type": "boolean"
         },
