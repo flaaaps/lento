@@ -17,7 +17,10 @@
 
 Keine Berechtigung ist nötig, und jede wird erst angefragt, wenn jemand die Funktion einschaltet.
 
-- **Kalender:** iOS kennt zum Lesen nur den vollen Zugriff. Der Kalenderdienst gibt trotzdem nur Beginn, Ende und „ganztägig“ weiter. Titel, Orte, Notizen und Gäste verlassen ihn nie. Der Datentyp dafür hat keine Felder.
+- **Kalender:** iOS kennt zum Lesen nur den vollen Zugriff. Gelesen werden heute und die nächsten sechs Tage.
+  - Die Planung bekommt nur Beginn und Ende belegter Zeiten. Der Datentyp dafür hat keine Felder für mehr.
+  - Unter **Routine → Kalender → Ansehen, was lento. sieht** steht jeder Eintrag, den die App liest, mit Titel und Kalendername. Ignorierte Einträge stehen mit Grund dabei. Titel werden nur geladen, solange diese Seite offen ist, und nie gespeichert, exportiert oder protokolliert.
+  - Orte und Notizen liest die App nicht. Bei Einladungen prüft sie nur, ob man selbst abgelehnt hat.
 - **Mitteilungen:** ohne Ton. Texte auf dem Sperrbildschirm erwähnen weder Stress noch Gesundheit. Ein Test stellt das sicher.
 - **Apple Health schreiben:** nur Achtsamkeitsminuten, nur wenn eingeschaltet.
 - **Apple Health lesen:** getrennt einschaltbar. iOS verrät nicht, ob Lesen abgelehnt wurde. Die App sagt das auch so.

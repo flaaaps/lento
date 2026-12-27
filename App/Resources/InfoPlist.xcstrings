@@ -31,13 +31,13 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "lento. schaut, wann du belegt bist, um einen freien Moment zu finden. Titel, Orte und Gäste werden nicht genutzt oder gespeichert."
+            "value" : "lento. schaut, wann du belegt bist, um einen freien Moment zu finden. Titel zeigt die App nur dir und speichert sie nie. Orte und Gäste werden nicht genutzt."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "lento. looks at when you are busy to find a free moment. Titles, places and guests are not used or stored."
+            "value" : "lento. looks at when you are busy to find a free moment. Titles are only shown to you and never saved. Places and guests are not used."
           }
         }
       }

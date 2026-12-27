@@ -70,6 +70,29 @@ import Testing
         #expect(app.model.nextGap == nil)
     }
 
+    @Test func whatIsShownIsWhatIsUsed() async throws {
+        let app = try TestApp()
+        #expect(await app.model.calendarEntries().isEmpty, "Nothing before someone connects the calendar")
+        #expect(await app.model.connectCalendar())
+        let entries = await app.model.calendarEntries()
+        let counted = entries.filter { $0.treatment == .counts }
+        #expect(!counted.isEmpty && counted.count < entries.count)
+        #expect(counted.map { DateInterval(start: $0.start, end: $0.end) } == app.model.availability?.busy.map { DateInterval(start: $0.start, end: $0.end) })
+        #expect(entries.allSatisfy { ($0.treatment == .counts) == (Copy.ignored($0.treatment) == nil) }, "Whatever is ignored says why")
+        app.model.disconnectCalendar()
+        #expect(await app.model.calendarEntries().isEmpty)
+    }
+
+    @Test func calendarTitlesStayOutOfTheData() async throws {
+        let app = try TestApp()
+        app.model.update { $0.routine = RoutineSuggester.suggest(for: $0.profile) }
+        #expect(await app.model.connectCalendar())
+        let titles = await app.model.calendarEntries().map(\.title)
+        #expect(!titles.isEmpty)
+        let export = String(decoding: try app.model.exportData(), as: UTF8.self)
+        #expect(!titles.contains { export.contains($0) })
+    }
+
     @Test func permissionsWithdrawnInSettingsAreRespected() async throws {
         let calendar = RevocableCalendar()
         let app = try TestApp(calendar: calendar)
@@ -81,6 +104,7 @@ import Testing
         app.reminders.revoke()
         await app.model.synchronise()
         #expect(app.model.availability == nil)
+        #expect(await app.model.calendarEntries().isEmpty)
         #expect(app.reminders.pending.isEmpty)
         #expect(!app.model.plan.isEmpty, "The routine goes on without either")
     }

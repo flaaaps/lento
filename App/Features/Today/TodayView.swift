@@ -273,6 +273,7 @@ struct WhySheet: View {
                     VStack(alignment: .leading, spacing: 8) {
                         SectionTitle("What we looked at")
                         Text(ContextSignal.allCases.filter(recommendation.signals.contains).map(Copy.signal).formatted(.list(type: .and)))
+                        if recommendation.signals.contains(.calendar) { CalendarDetailsButton() }
                     }
                     if !recommendation.alternatives.isEmpty {
                         VStack(alignment: .leading, spacing: 4) {

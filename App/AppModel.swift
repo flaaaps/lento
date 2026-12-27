@@ -179,11 +179,19 @@ final class AppModel {
 
     // MARK: Connections
 
+    var calendarBufferMinutes: Int { scheduling.bufferMinutes }
+
     func connectCalendar() async -> Bool {
         let result = await services.calendar.requestAccess()
         update { $0.preferences.usesCalendar = result == .granted }
         await synchronise()
         return result == .granted
+    }
+
+    /// What the calendar looks like to lento., for showing it. Handed to the caller and not kept here.
+    func calendarEntries() async -> [CalendarEntry] {
+        guard preferences.usesCalendar, services.calendar.permission == .granted, let range = calendarRange else { return [] }
+        return await services.calendar.entries(in: range).sorted { ($0.start, $0.end, $0.id) < ($1.start, $1.end, $1.id) }
     }
 
     func disconnectCalendar() {
@@ -246,11 +254,14 @@ final class AppModel {
     // MARK: Private
 
     private func loadAvailability() async -> CalendarAvailability? {
-        guard preferences.usesCalendar, calendarPermission == .granted else { return nil }
-        let start = calendar.startOfDay(for: services.time.now)
-        guard let end = calendar.date(byAdding: .day, value: 7, to: start) else { return nil }
-        let range = DateInterval(start: start, end: end)
+        guard preferences.usesCalendar, calendarPermission == .granted, let range = calendarRange else { return nil }
         return CalendarAvailability(range: range, events: await services.calendar.busyIntervals(in: range))
+    }
+
+    /// Today and the six days after it. Nothing outside of this is read.
+    private var calendarRange: DateInterval? {
+        let start = calendar.startOfDay(for: services.time.now)
+        return calendar.date(byAdding: .day, value: 7, to: start).map { DateInterval(start: start, end: $0) }
     }
 
     private func planRequest(days: Int) -> SchedulingEngine.Request {

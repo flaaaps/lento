@@ -116,6 +116,18 @@ final class JourneyTests: XCTestCase {
         app.expect("recommendation-headline")
     }
 
+    @MainActor func testSeeingWhatTheCalendarShows() {
+        let app = XCUIApplication.lento("-onboarded")
+        app.openTab(2)
+        app.tap("connect-calendar")
+        app.tap("calendar-details")
+        let entry = { (text: String) in app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS %@", text)).firstMatch }
+        XCTAssertTrue(entry("Design Review").waitForExistence(timeout: 5))
+        XCTAssertTrue(entry("Ignored, because you declined").exists)
+        app.buttons["Done"].firstMatch.tap()
+        XCTAssertTrue(entry("Design Review").waitForNonExistence(timeout: 5))
+    }
+
     // 8
     @MainActor func testInsights() {
         let empty = XCUIApplication.lento("-onboarded")

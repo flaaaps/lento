@@ -38,13 +38,15 @@ Debug-Builds verstehen Startargumente (Schema → Run → Arguments):
 ## Testen
 
 ```sh
-Scripts/test.sh core                                     # 77 Tests, ohne Simulator
+Scripts/test.sh core                                     # 78 Tests, ohne Simulator
 Scripts/validate.py                                      # Inhalte gegen JSON-Schemas
 DEVICE="iPhone 17" Scripts/build.sh build-for-testing
 DEVICE="iPhone 17" Scripts/test.sh app                   # Tests in der App
 DEVICE="iPhone 17" Scripts/test.sh ui                    # Abläufe und Bedienungshilfen
 Scripts/strings.py                                       # Übersetzungen vollständig?
 ```
+
+Ein App-Test liest den echten iOS-Kalender und wird ohne Freigabe übersprungen. Erlauben mit `xcrun simctl privacy "iPhone 17" grant calendar app.studypilot.lento`.
 
 Letzte Ergebnisse stehen in [Teststand](#teststand).
 
@@ -79,12 +81,12 @@ Letzter vollständiger Lauf: 27. Dezember 2026, Xcode 27.3, Simulator iPhone 17 
 
 | Prüfung | Ergebnis |
 |---|---|
-| Core-Tests (Engines, Sicherheit, Inhalte, Formate) | 77 von 77 bestanden |
-| App-Tests (Speicher, Session, Links, Farben, Klang, Erinnerungen) | 35 von 35 bestanden |
-| UI-Tests: 9 geforderte Abläufe und Export | 10 von 10 bestanden |
-| UI-Tests: Apple-Audit für Bedienungshilfen, 8 Screens | 2 von 2 bestanden, mit Ausnahmen (siehe unten) |
+| Core-Tests (Engines, Sicherheit, Inhalte, Formate) | 78 von 78 bestanden |
+| App-Tests (Speicher, Session, Links, Farben, Klang, Erinnerungen) | 38 von 38 bestanden |
+| UI-Tests: 9 geforderte Abläufe, Export und Kalenderansicht | 11 von 11 bestanden |
+| UI-Tests: Apple-Audit für Bedienungshilfen, 9 Screens | 2 von 2 bestanden, mit Ausnahmen (siehe unten) |
 | JSON-Inhalte gegen Schemas | 6 von 6 gültig |
-| Übersetzungen | 443 Texte, alle auf Deutsch und Englisch |
+| Übersetzungen | 463 Texte, alle auf Deutsch und Englisch |
 | Debug- und Release-Build | ohne Fehler, keine Warnungen im eigenen Code |
 | Freigabeprüfung für die Veröffentlichung | **schlägt absichtlich fehl**, fachliche Freigabe fehlt |
 
@@ -96,7 +98,7 @@ Nicht gemessen: Startzeit, Energieverbrauch und Speicherbedarf auf echten Gerät
 
 ## Bekannte Einschränkungen
 
-- **Nur im Simulator getestet** (iPhone 17, iOS 26.5). Haptik, Ton bei gesperrtem Bildschirm, Anrufe und Kopfhörer, echte Kalender- und Health-Daten, Siri und Energieverbrauch brauchen einen Test auf Geräten.
+- **Nur im Simulator getestet** (iPhone 17, iOS 26.5). Haptik, Ton bei gesperrtem Bildschirm, Anrufe und Kopfhörer, echte Kalender-Konten und Health-Daten, Siri und Energieverbrauch brauchen einen Test auf Geräten.
 - **Haptik nur bei eingeschaltetem Bildschirm.** iOS erlaubt sie im Hintergrund nicht. Mit gesperrtem Bildschirm führt nur Ton.
 - **Ohne Ton pausiert die Session**, wenn man die App verlässt, weil iOS sie dann anhält.
 - **Erinnerungen planen eine Woche voraus.** Ändert sich der Kalender, während die App geschlossen ist, passt sich der Plan erst beim nächsten Öffnen an oder wenn iOS Hintergrundzeit gibt.

@@ -332,7 +332,25 @@ enum Copy {
         }
     }
 
+    // MARK: Calendar
+
+    /// `nil` for entries that count, because then there is nothing to explain.
+    static func ignored(_ treatment: CalendarTreatment) -> String? {
+        switch treatment {
+        case .counts: nil
+        case .allDay: String(localized: "Ignored, because it lasts all day")
+        case .markedFree: String(localized: "Ignored, because it's marked as free")
+        case .declined: String(localized: "Ignored, because you declined")
+        case .cancelled: String(localized: "Ignored, because it was cancelled")
+        case .noDuration: String(localized: "Ignored, because it has no length")
+        }
+    }
+
     // MARK: Formats
+
+    static func hours(minutes: Int, width: Duration.UnitsFormatStyle.UnitWidth = .wide) -> String {
+        Duration.seconds(minutes * 60).formatted(.units(allowed: [.hours, .minutes], width: width))
+    }
 
     static func minutes(_ minutes: Int) -> String { String(localized: "\(minutes) min") }
 

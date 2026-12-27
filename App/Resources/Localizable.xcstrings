@@ -221,6 +221,16 @@
         }
       }
     },
+    "All day" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ganztägig"
+          }
+        }
+      }
+    },
     "An earlier rhythm was too fast for you. This one is slower." : {
       "localizations" : {
         "de" : {
@@ -241,6 +251,36 @@
         }
       }
     },
+    "%@ booked" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ belegt"
+          }
+        }
+      }
+    },
+    "%@ booked, a full day" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ belegt, ein voller Tag"
+          }
+        }
+      }
+    },
+    "From %@ of appointments a day, suggestions stay short until the evening." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ab %@ Terminen am Tag bleiben Vorschläge bis zum Abend kurz."
+          }
+        }
+      }
+    },
     "Good to know. We'll lean towards a slower rhythm." : {
       "localizations" : {
         "de" : {
@@ -257,6 +297,56 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Gut zu wissen. Wir wählen eher kürzere Atemzüge."
+          }
+        }
+      }
+    },
+    "Ignored, because it has no length" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wird ignoriert, weil ohne Dauer"
+          }
+        }
+      }
+    },
+    "Ignored, because it lasts all day" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wird ignoriert, weil ganztägig"
+          }
+        }
+      }
+    },
+    "Ignored, because it was cancelled" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wird ignoriert, weil der Termin abgesagt wurde"
+          }
+        }
+      }
+    },
+    "Ignored, because it's marked as free" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wird ignoriert, weil als frei markiert"
+          }
+        }
+      }
+    },
+    "Ignored, because you declined" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wird ignoriert, weil du abgelehnt hast"
           }
         }
       }
@@ -1922,12 +2012,12 @@
         }
       }
     },
-    "lento. can find free moments between your appointments. iOS asks for full access, but we only look at when you're busy. Titles, places and guests aren't used, and nothing leaves your device." : {
+    "lento. can find free moments between your appointments. iOS asks for full access, but we only look at when you're busy. Titles are only shown to you, places and guests aren't used, and nothing leaves your device." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "lento. kann freie Momente zwischen deinen Terminen finden. iOS fragt nach vollem Zugriff, wir schauen aber nur, wann du belegt bist. Titel, Orte und Gäste nutzen wir nicht, und nichts verlässt dein Gerät."
+            "value" : "lento. kann freie Momente zwischen deinen Terminen finden. iOS fragt nach vollem Zugriff, wir schauen aber nur, wann du belegt bist. Titel zeigen wir nur dir, Orte und Gäste nutzen wir nicht, und nichts verlässt dein Gerät."
           }
         }
       }
@@ -2392,6 +2482,16 @@
         }
       }
     },
+    "No title" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ohne Titel"
+          }
+        }
+      }
+    },
     "No values to show. Either there are none for this period or reading isn't allowed. iOS doesn't tell apps which." : {
       "localizations" : {
         "de" : {
@@ -2428,6 +2528,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Nicht bei Dingen, die deine Aufmerksamkeit brauchen"
+          }
+        }
+      }
+    },
+    "Nothing booked" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nichts belegt"
           }
         }
       }
@@ -2902,6 +3012,16 @@
         }
       }
     },
+    "Reminders before appointments only come if you turn them on." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erinnerungen vor Terminen kommen nur, wenn du sie einschaltest."
+          }
+        }
+      }
+    },
     "Remove" : {
       "localizations" : {
         "de" : {
@@ -3058,6 +3178,26 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Bereich"
+          }
+        }
+      }
+    },
+    "See what lento. sees" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ansehen, was lento. sieht"
+          }
+        }
+      }
+    },
+    "Sessions from your routine keep %@ away from appointments. If there's no room, they move, or that day goes without." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sessions aus deiner Routine halten %@ Abstand zu Terminen. Ist kein Platz, weichen sie aus oder fallen an dem Tag aus."
           }
         }
       }
@@ -3472,6 +3612,16 @@
         }
       }
     },
+    "Suggestions fit into the time before your next appointment." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vorschläge passen in die Zeit bis zu deinem nächsten Termin."
+          }
+        }
+      }
+    },
     "Support my focus" : {
       "localizations" : {
         "de" : {
@@ -3722,6 +3872,26 @@
         }
       }
     },
+    "There's nothing in your calendar for these days." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Für diese Tage steht nichts in deinem Kalender."
+          }
+        }
+      }
+    },
+    "These are the entries lento. can see today and in the next six days, from every calendar on this device." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diese Einträge sieht lento. für heute und die nächsten sechs Tage, aus allen Kalendern auf diesem Gerät."
+          }
+        }
+      }
+    },
     "These values depend on sleep, movement, health, and how they were measured. They are not a stress score, and lento. doesn't use heart data for recommendations." : {
       "localizations" : {
         "de" : {
@@ -3828,6 +3998,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Tageszeit"
+          }
+        }
+      }
+    },
+    "Titles are only loaded for this page. lento. doesn't save them or use them for your plan, and nothing leaves your device." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Titel werden nur für diese Seite geladen. lento. speichert sie nicht und nutzt sie nicht für deinen Plan. Nichts verlässt dein Gerät."
           }
         }
       }
@@ -4048,6 +4228,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Was herauskam"
+          }
+        }
+      }
+    },
+    "What lento. does with it" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Was lento. damit macht"
           }
         }
       }
@@ -4408,6 +4598,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Du hast angegeben, dass du gestresst bist. Deshalb haben wir etwas Sanftes gewählt."
+          }
+        }
+      }
+    },
+    "Your calendar" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dein Kalender"
           }
         }
       }

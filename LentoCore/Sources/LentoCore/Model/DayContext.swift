@@ -13,6 +13,22 @@ public struct BusyInterval: Codable, Hashable, Sendable {
     }
 }
 
+/// Whether a calendar entry takes up time, and if not, why.
+///
+/// The only place that decides this, so what the app shows about the calendar is what it really uses.
+public enum CalendarTreatment: Hashable, Sendable, CaseIterable {
+    case counts, allDay, markedFree, declined, cancelled, noDuration
+
+    public init(start: Date, end: Date, isAllDay: Bool = false, isMarkedFree: Bool = false, isDeclined: Bool = false, isCancelled: Bool = false) {
+        if isCancelled { self = .cancelled }
+        else if isDeclined { self = .declined }
+        else if isAllDay { self = .allDay }
+        else if isMarkedFree { self = .markedFree }
+        else if end <= start { self = .noDuration }
+        else { self = .counts }
+    }
+}
+
 /// What the calendar knows for a range. Outside of `range` nothing is known, which is not the same as free.
 public struct CalendarAvailability: Codable, Hashable, Sendable {
     public var range: DateInterval

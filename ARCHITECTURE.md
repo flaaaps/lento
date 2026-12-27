@@ -76,6 +76,18 @@ Regelbasiert und deterministisch: gleicher Kontext, gleiches Ergebnis. Kein masc
 
 Beispiel, warum das Limit bei Feedback wichtig ist: Auch wer „Langes Ausatmen“ sehr mag, bekommt fünf Minuten vor einem Termin eine Übung, die in die Zeit passt.
 
+### Kalender
+
+`CalendarTreatment` entscheidet an einer einzigen Stelle, ob ein Eintrag Zeit belegt. Ganztägige, abgelehnte, abgesagte, als frei markierte Einträge und solche ohne Dauer zählen nicht. Die Planung (`busyIntervals`) und die Seite „Ansehen, was lento. sieht“ (`entries`) nutzen dieselbe Entscheidung.
+
+| Wofür | Wirkung |
+|---|---|
+| Routine | 5 Minuten Abstand zu Terminen. Ohne Platz verschiebt sich die Session innerhalb ihres Spielraums oder entfällt an dem Tag |
+| Vorschlag für jetzt | Dauer passt bis 2 Minuten vor den nächsten Termin, mindestens 1 Minute. Ab 45 Minuten vorher eher eine Übung für kurze Pausen |
+| Voller Tag | ab 5 Stunden belegt höchstens 3 Minuten, bis zum Abend |
+| Erinnerung vor Terminen | nur wenn eingeschaltet, höchstens eine am Tag |
+| Lücke auf „Heute“ | nächste freie Zeit zwischen zwei Terminen |
+
 ### Welcher Rhythmus
 
 [`PaceSelector`](LentoCore/Sources/LentoCore/Recommendation/PaceSelector.swift) wählt den Rhythmus für Empfehlung, Übungsseite, Routine, Links und Kurzbefehle:

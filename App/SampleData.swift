@@ -1,6 +1,6 @@
 #if DEBUG
-import Foundation
 import LentoCore
+import SwiftUI
 
 /// Invented data for tests, previews and screenshots. Not part of release builds.
 enum SampleData {
@@ -50,11 +50,30 @@ final class SampleCalendar: CalendarService {
     }
 
     func busyIntervals(in range: DateInterval) async -> [BusyInterval] {
+        await entries(in: range).filter { $0.treatment == .counts }.map { BusyInterval(start: $0.start, end: $0.end) }
+    }
+
+    func entries(in range: DateInterval) async -> [CalendarEntry] {
         guard permission == .granted else { return [] }
-        return [(12, 30), (90, 60), (240, 45)].map { offset, length in
-            let start = now.addingTimeInterval(Double(offset) * 60)
-            return BusyInterval(start: start, end: start.addingTimeInterval(Double(length) * 60))
-        }
+        let day = 24 * 60
+        return [
+            entry("Design Review", "Team", .orange, at: 12, minutes: 30),
+            entry("Workshop", "Team", .orange, at: 90, minutes: 60),
+            entry("Zahnärztin", "Privat", .blue, at: 240, minutes: 45),
+            entry("Newsletter", "Team", .orange, at: 170, minutes: 30, isDeclined: true),
+            entry("Mika", "Geburtstage", .pink, at: day, minutes: day, isAllDay: true),
+            entry("Zug nach Hamburg", "Privat", .blue, at: day + 60, minutes: 150, isMarkedFree: true)
+        ]
+    }
+
+    private func entry(_ title: String, _ calendarName: String, _ color: Color, at offset: Int, minutes: Int, isAllDay: Bool = false, isMarkedFree: Bool = false, isDeclined: Bool = false) -> CalendarEntry {
+        var start = now.addingTimeInterval(Double(offset) * 60)
+        if isAllDay { start = Calendar.current.startOfDay(for: start) }
+        let end = start.addingTimeInterval(Double(minutes) * 60 - (isAllDay ? 1 : 0))
+        return CalendarEntry(
+            id: title, title: title, calendarName: calendarName, color: color, start: start, end: end,
+            treatment: CalendarTreatment(start: start, end: end, isAllDay: isAllDay, isMarkedFree: isMarkedFree, isDeclined: isDeclined)
+        )
     }
 
     var changes: AsyncStream<Void> { AsyncStream { $0.finish() } }

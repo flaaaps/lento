@@ -346,7 +346,7 @@
 				INFOPLIST_FILE = Config/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = lento.;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
-				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "lento. looks at when you are busy to find a free moment. Titles, places and guests are not used or stored.";
+				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "lento. looks at when you are busy to find a free moment. Titles are only shown to you and never saved. Places and guests are not used.";
 				INFOPLIST_KEY_NSHealthShareUsageDescription = "lento. can show your resting heart rate, heart rate variability and sleep over time. The values stay on your device.";
 				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "lento. can save your finished sessions as Mindful Minutes.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -375,7 +375,7 @@
 				INFOPLIST_FILE = Config/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = lento.;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
-				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "lento. looks at when you are busy to find a free moment. Titles, places and guests are not used or stored.";
+				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "lento. looks at when you are busy to find a free moment. Titles are only shown to you and never saved. Places and guests are not used.";
 				INFOPLIST_KEY_NSHealthShareUsageDescription = "lento. can show your resting heart rate, heart rate variability and sleep over time. The values stay on your device.";
 				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "lento. can save your finished sessions as Mindful Minutes.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;

@@ -173,12 +173,13 @@ struct CalendarConnection: View {
         VStack(alignment: .leading, spacing: 10) {
             if model.preferences.usesCalendar, model.calendarPermission == .granted {
                 Text("Sessions move around your appointments.").foregroundStyle(.lentoSecondary)
+                CalendarDetailsButton()
                 Button("Stop using the calendar") { model.disconnectCalendar() }.buttonStyle(QuietButtonStyle()).padding(.leading, -12)
             } else if model.calendarPermission == .denied {
                 Text("lento. has no calendar access. Sessions stay at the times you set, and you can give each one some room to move.").foregroundStyle(.lentoSecondary).accessibilityIdentifier("calendar-denied")
                 Button("Open Settings") { URL(string: UIApplication.openSettingsURLString).map { openURL($0) } }.buttonStyle(QuietButtonStyle()).padding(.leading, -12)
             } else {
-                Text("lento. can find free moments between your appointments. iOS asks for full access, but we only look at when you're busy. Titles, places and guests aren't used, and nothing leaves your device.").foregroundStyle(.lentoSecondary)
+                Text("lento. can find free moments between your appointments. iOS asks for full access, but we only look at when you're busy. Titles are only shown to you, places and guests aren't used, and nothing leaves your device.").foregroundStyle(.lentoSecondary)
                 Button("Connect calendar") { Task { _ = await model.connectCalendar() } }.buttonStyle(QuietButtonStyle()).padding(.leading, -12).accessibilityIdentifier("connect-calendar")
             }
         }

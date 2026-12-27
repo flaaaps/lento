@@ -176,6 +176,17 @@ struct RecommendationTests {
         #expect(result.window == nil && !result.signals.contains(.calendar))
     }
 
+    @Test func onlyRealAppointmentsTakeUpTime() {
+        let end = noon.addingTimeInterval(1800)
+        #expect(CalendarTreatment(start: noon, end: end) == .counts)
+        #expect(CalendarTreatment(start: noon, end: end, isAllDay: true) == .allDay)
+        #expect(CalendarTreatment(start: noon, end: end, isMarkedFree: true) == .markedFree)
+        #expect(CalendarTreatment(start: noon, end: end, isDeclined: true) == .declined)
+        #expect(CalendarTreatment(start: noon, end: end, isDeclined: true, isCancelled: true) == .cancelled)
+        #expect(CalendarTreatment(start: noon, end: noon) == .noDuration)
+        #expect(CalendarTreatment(start: end, end: noon) == .noDuration)
+    }
+
     @Test func allDayEventsAndRunningMeetingsDoNotBlock() {
         let day = DateInterval(start: calendar().startOfDay(for: noon), duration: 86_400)
         let allDay = CalendarAvailability(range: day, events: [BusyInterval(start: day.start, end: day.end, isAllDay: true)])
