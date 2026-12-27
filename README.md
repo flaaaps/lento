@@ -114,4 +114,6 @@ Die vollständige Liste steht in der [Roadmap](ROADMAP.md#vor-der-veröffentlich
 
 ## Rechte
 
-Klänge werden im Code berechnet, Logo und Grafiken sind für dieses Projekt entstanden, Symbole stammen aus SF Symbols und sind an Apple-Plattformen gebunden. Eine Lizenz für den Quellcode ist noch nicht festgelegt.
+lento. steht unter der [MIT-Lizenz](LICENSE).
+
+Klänge werden im Code berechnet, Logo und Grafiken sind für dieses Projekt entstanden, Symbole stammen aus SF Symbols und sind an Apple-Plattformen gebunden.
